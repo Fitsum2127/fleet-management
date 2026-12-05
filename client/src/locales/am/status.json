@@ -1,0 +1,47 @@
+{
+  "status": {
+    "available": "ዝግጁ የሆነ", "in_use": "በስራ ላይ", "under_maintenance": "በጥገና ላይ", "out_of_service": "ከአገልግሎት ውጭ",
+    "active": "ንቁ", "inactive": "ንቁ ያልሆነ", "suspended": "ታግዷል",
+    "pending": "በመጠባበቅ ላይ", "pending_dept_head": "የመምሪያ ኃላፊ ይጠብቃል", "pending_fleet_manager": "የትራንስፖርት ሃላፊ ይጠብቃል",
+    "approved": "ጸድቋል", "rejected": "ውድቅ ተደርጓል", "assigned": "ተመድቧል", "in_progress": "በሂደት ላይ", "completed": "ተጠናቋል",
+    "cancelled": "ተሰርዟል", "scheduled": "ተይዟል",
+    "reported": "ሪፖርት ተደርጓል", "in_garage": "በጋራዥ ውስጥ", "waiting_parts": "መለዋወጫ በመጠበቅ ላይ",
+    "exited": "ወጥቷል", "expired": "ጊዜው አልፏል", "revoked": "ተሽሯል", "issued": "ተሰጥቷል", "redeemed": "ተጠቅሟል",
+    "submitted": "ገብቷል", "under_review": "በግምገማ ላይ", "settled": "ተከፍሏል",
+    "unpaid": "ያልተከፈለ", "paid": "ተከፍሏል", "disputed": "ክርክር ላይ",
+    "new": "አዲስ", "reviewed": "ተገምግሟል", "closed": "ተዘግቷል",
+    "in_stock": "በክምችት", "mounted": "ተገጥሟል", "worn": "ያለቀ", "disposed": "ተወግዷል",
+    "installed": "ተተክሏል", "replaced": "ተተክቷል", "purchased": "ተገዝቷል",
+    "ok": "መልካም", "due_soon": "በቅርቡ ይደርሳል", "overdue": "ጊዜው አልፎበታል", "replace_due": "ለመተካት ጊዜው ደርሷል",
+    "minor": "ቀላል", "moderate": "መካከለኛ", "severe": "ከባድ",
+    "low": "ዝቅተኛ", "normal": "መደበኛ", "high": "ከፍተኛ", "emergency": "ድንገተኛ", "urgent": "አስቸኳይ",
+    "info": "መረጃ", "warning": "ማስጠንቀቂያ", "danger": "አደጋ",
+    "valid": "ትክክለኛ", "invalid": "ልክ ያልሆነ", "open": "ክፍት", "resolved": "ተፈትቷል", "read": "ተነብቧል"
+  },
+  "docType": { "libre": "ሊብሬ (የባለቤትነት መጽሐፍ)", "insurance": "ኢንሹራንስ", "bolo": "ዓመታዊ ፍተሻ (ቦሎ)", "road_permit": "የመንገድ ፈቃድ", "other": "ሌላ" },
+  "vehicleType": { "sedan": "ሴዳን", "suv": "ኤስዩቪ", "pickup": "ፒክአፕ", "minibus": "ሚኒባስ", "bus": "አውቶቡስ", "ambulance": "አምቡላንስ", "truck": "የጭነት መኪና" },
+  "fuelType": { "petrol": "ቤንዚን", "diesel": "ናፍጣ" },
+  "tripType": { "city": "የከተማ ውስጥ ጉዞ", "field": "የመስክ ጉዞ" },
+  "leaveType": { "annual": "ዓመታዊ", "sick": "የህመም", "maternity": "የወሊድ", "other": "ሌላ" },
+  "position": { "front_left": "የፊት ግራ", "front_right": "የፊት ቀኝ", "rear_left": "የኋላ ግራ", "rear_right": "የኋላ ቀኝ", "spare": "መለዋወጫ" },
+  "expenseCategory": { "fuel": "ነዳጅ", "maintenance": "ጥገና", "trip": "ጉዞ", "insurance": "ኢንሹራንስ", "per_diem": "ውሎ አበል", "parts": "መለዋወጫ", "other": "ሌላ" },
+  "feedbackCategory": { "driving": "አነዳድ", "cleanliness": "ንጽህና", "delay": "መዘግየት", "safety": "ደህንነት", "other": "ሌላ" },
+  "orderType": { "preventive": "መከላከያ", "corrective": "ማስተካከያ", "breakdown": "ብልሽት" },
+  "alertType": {
+    "document": "ሰነድ", "license": "የመንጃ ፈቃድ", "service_due": "አገልግሎት", "warranty": "ዋስትና", "tire_rotation": "የጎማ ማሽከርከር",
+    "tire_replace": "የጎማ መተካት", "battery": "ባትሪ", "budget": "በጀት", "low_stock": "ዝቅተኛ ክምችት",
+    "geofence_exit": "ከዞን መውጣት", "route_deviation": "ከመንገድ መውጣት", "after_hours": "ከሰዓት ውጭ"
+  },
+  "gateEvent": { "exit": "መውጫ", "entry": "መግቢያ", "rejected": "ተቀባይነት አላገኘም" },
+  "gateReason": {
+    "invalid": "ልክ ያልሆነ ፈቃድ", "expired": "ጊዜው አልፏል", "not_found": "አልተገኘም", "revoked": "ተሽሯል", "already_used": "ቀደም ብሎ ተጠቅሟል",
+    "not_yet_valid": "ገና አልጀመረም", "vehicle_blocked": "ተሽከርካሪው ታግዷል", "odometer_lower": "ኦዶሜትር በጣም ዝቅተኛ ነው"
+  },
+  "movement": { "in": "ክምችት ግቤት", "out": "ክምችት ወጪ" },
+  "inspectionType": { "pre_trip": "ከጉዞ በፊት", "post_trip": "ከጉዞ በኋላ" },
+  "inspectionItem": {
+    "brakes": "ፍሬን", "steering": "መሪ", "tires": "ጎማዎች", "tire_pressure": "የጎማ ግፊት", "lights": "መብራቶች",
+    "oil_level": "የዘይት መጠን", "water_level": "የውሃ መጠን", "first_aid_kit": "የመጀመሪያ እርዳታ ሳጥን", "fire_extinguisher": "የእሳት ማጥፊያ",
+    "mirrors": "መስተዋቶች", "wipers": "መጥረጊያዎች", "horn": "ቀንድ", "seat_belts": "የመቀመጫ ቀበቶዎች"
+  }
+}

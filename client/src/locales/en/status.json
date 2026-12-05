@@ -1,0 +1,47 @@
+{
+  "status": {
+    "available": "Available", "in_use": "In-Use", "under_maintenance": "Under Maintenance", "out_of_service": "Out of Service",
+    "active": "Active", "inactive": "Inactive", "suspended": "Suspended",
+    "pending": "Pending", "pending_dept_head": "Awaiting Dept. Head", "pending_fleet_manager": "Awaiting Fleet Manager",
+    "approved": "Approved", "rejected": "Rejected", "assigned": "Assigned", "in_progress": "In Progress", "completed": "Completed",
+    "cancelled": "Cancelled", "scheduled": "Scheduled",
+    "reported": "Reported", "in_garage": "In Garage", "waiting_parts": "Waiting for Parts",
+    "exited": "Exited", "expired": "Expired", "revoked": "Revoked", "issued": "Issued", "redeemed": "Redeemed",
+    "submitted": "Submitted", "under_review": "Under Review", "settled": "Settled",
+    "unpaid": "Unpaid", "paid": "Paid", "disputed": "Disputed",
+    "new": "New", "reviewed": "Reviewed", "closed": "Closed",
+    "in_stock": "In Stock", "mounted": "Mounted", "worn": "Worn", "disposed": "Disposed",
+    "installed": "Installed", "replaced": "Replaced", "purchased": "Purchased",
+    "ok": "OK", "due_soon": "Due Soon", "overdue": "Overdue", "replace_due": "Replacement Due",
+    "minor": "Minor", "moderate": "Moderate", "severe": "Severe",
+    "low": "Low", "normal": "Normal", "high": "High", "emergency": "Emergency", "urgent": "Urgent",
+    "info": "Info", "warning": "Warning", "danger": "Danger",
+    "valid": "Valid", "invalid": "Invalid", "open": "Open", "resolved": "Resolved", "read": "Read"
+  },
+  "docType": { "libre": "Libre (ownership book)", "insurance": "Insurance", "bolo": "Annual inspection (Bolo)", "road_permit": "Road permit", "other": "Other" },
+  "vehicleType": { "sedan": "Sedan", "suv": "SUV", "pickup": "Pickup", "minibus": "Minibus", "bus": "Bus", "ambulance": "Ambulance", "truck": "Truck" },
+  "fuelType": { "petrol": "Petrol", "diesel": "Diesel" },
+  "tripType": { "city": "City trip", "field": "Field trip" },
+  "leaveType": { "annual": "Annual", "sick": "Sick", "maternity": "Maternity", "other": "Other" },
+  "position": { "front_left": "Front left", "front_right": "Front right", "rear_left": "Rear left", "rear_right": "Rear right", "spare": "Spare" },
+  "expenseCategory": { "fuel": "Fuel", "maintenance": "Maintenance", "trip": "Trip", "insurance": "Insurance", "per_diem": "Per diem", "parts": "Spare parts", "other": "Other" },
+  "feedbackCategory": { "driving": "Driving", "cleanliness": "Cleanliness", "delay": "Delay", "safety": "Safety", "other": "Other" },
+  "orderType": { "preventive": "Preventive", "corrective": "Corrective", "breakdown": "Breakdown" },
+  "alertType": {
+    "document": "Document", "license": "License", "service_due": "Service due", "warranty": "Warranty", "tire_rotation": "Tire rotation",
+    "tire_replace": "Tire replacement", "battery": "Battery", "budget": "Budget", "low_stock": "Low stock",
+    "geofence_exit": "Left zone", "route_deviation": "Route deviation", "after_hours": "After hours"
+  },
+  "gateEvent": { "exit": "Exit", "entry": "Entry", "rejected": "Rejected" },
+  "gateReason": {
+    "invalid": "Invalid pass", "expired": "Expired", "not_found": "Not found", "revoked": "Revoked", "already_used": "Already used",
+    "not_yet_valid": "Not yet valid", "vehicle_blocked": "Vehicle blocked", "odometer_lower": "Odometer too low"
+  },
+  "movement": { "in": "Stock in", "out": "Stock out" },
+  "inspectionType": { "pre_trip": "Pre-trip", "post_trip": "Post-trip" },
+  "inspectionItem": {
+    "brakes": "Brakes", "steering": "Steering", "tires": "Tires", "tire_pressure": "Tire pressure", "lights": "Lights",
+    "oil_level": "Oil level", "water_level": "Water level", "first_aid_kit": "First-aid kit", "fire_extinguisher": "Fire extinguisher",
+    "mirrors": "Mirrors", "wipers": "Wipers", "horn": "Horn", "seat_belts": "Seat belts"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "common": {
+    "create": "ፍጠር", "update": "አዘምን", "new": "አዲስ", "details": "ዝርዝር", "back": "ተመለስ", "home": "ዋና ገጽ",
+    "deleteTitle": "መዝገብ ሰርዝ",
+    "deleteMsg": "{{name}}ን መሰረዝ እርግጠኛ ነዎት? ይህ ሊመለስ አይችልም።",
+    "deleted": "በተሳካ ሁኔታ ተሰርዟል", "saved": "በተሳካ ሁኔታ ተቀምጧል", "created": "በተሳካ ሁኔታ ተፈጥሯል", "updated": "በተሳካ ሁኔታ ተዘምኗል",
+    "export": "ላክ", "download": "አውርድ", "upload": "ጫን",
+    "chooseFile": "ፋይል ይምረጡ", "dragDrop": "ወይም እዚህ ይጎትቱ", "remove": "አስወግድ", "currentFile": "አሁን ያለው ፋይል",
+    "yes": "አዎ", "no": "አይ", "apply": "ተግብር", "clear": "ማጣሪያ አጽዳ", "print": "አትም",
+    "showing": "ከ{{total}} ውስጥ {{from}}-{{to}} በመታየት ላይ", "first": "የመጀመሪያ ገጽ", "last": "የመጨረሻ ገጽ",
+    "description": "መግለጫ", "notes": "ማስታወሻ", "amount": "መጠን", "type": "ዓይነት", "priority": "ቅድሚያ",
+    "date": "ቀን", "time": "ሰዓት", "reason": "ምክንያት", "comment": "አስተያየት", "optional": "አማራጭ",
+    "somethingWrong": "በዚህ ገጽ ላይ ችግር ተፈጥሯል", "reload": "ገጹን እንደገና ጫን",
+    "searchEverything": "ገጾችን እና ተሽከርካሪዎችን ፈልግ...", "pages": "ገጾች", "vehicles": "ተሽከርካሪዎች", "noResults": "ውጤት አልተገኘም"
+  },
+  "menu": {
+    "dashboard": "ዳሽቦርድ", "tripRequests": "የጉዞ ጥያቄዎች", "requestVehicle": "ተሽከርካሪ ጥያቄ", "myRequests": "የእኔ የጉዞ ጥያቄዎች",
+    "dispatch": "የጉዞ መመደብ", "trips": "ጉዞዎች", "myTrips": "የተመደቡ ጉዞዎች", "pooling": "የጉዞ ማዋሃድ", "shuttleManage": "የግቢ ሹትል",
+    "vehicles": "ተሽከርካሪዎች", "drivers": "አሽከርካሪዎች", "vehicleDocuments": "የተሽከርካሪ ሰነዶች", "leaves": "የአሽከርካሪ ፈቃድ",
+    "shifts": "ፈረቃ እና ትርፍ ሰዓት", "scorecard": "የደህንነት ውጤት", "alerts": "የተሽከርካሪ ማንቂያዎች",
+    "preTrip": "ከጉዞ በፊት ፍተሻ", "postTrip": "ከጉዞ በኋላ ፍተሻ", "inspections": "ፍተሻዎች", "odometerLogs": "የኦዶሜትር መዝገብ",
+    "fuelLogs": "የነዳጅ መዝገብ", "fuelFlags": "የነዳጅ ጥርጣሬዎች", "fuelEfficiency": "የነዳጅ ቅልጥፍና", "breakdown": "የብልሽት ሪፖርቶች",
+    "vouchers": "የነዳጅ ቫውቸሮች", "quotas": "የነዳጅ ኮታ",
+    "maintenance": "ጥገና", "maintenanceSchedules": "የአገልግሎት መርሐግብር", "repairHistory": "የጥገና ታሪክ",
+    "tires": "ጎማዎች", "batteries": "ባትሪዎች", "vendors": "የጋራዥ አቅራቢዎች", "warranties": "ዋስትናዎች",
+    "inventory": "መለዋወጫ ዕቃዎች", "partRequests": "የመለዋወጫ ጥያቄዎች", "purchaseRequests": "የግዢ ጥያቄዎች",
+    "stockHistory": "የክምችት ታሪክ", "stockIn": "ክምችት ግቤት", "stockOut": "ክምችት ወጪ",
+    "gatePass": "የመውጫ ፈቃድ ማረጋገጫ", "gateHistory": "የበር ታሪክ", "gatePasses": "የበር ፈቃዶች",
+    "fuelExpenses": "የነዳጅ ወጪዎች", "repairExpenses": "የጥገና ወጪዎች", "partPurchases": "የመለዋወጫ ግዢዎች",
+    "perDiem": "የአሽከርካሪ ውሎ አበል", "budgets": "የመምሪያ በጀት", "expenses": "ወጪዎች", "costPerKm": "በኪሎ ሜትር ወጪ",
+    "depreciation": "የዋጋ ቅናሽ", "financialReports": "የፋይናንስ ሪፖርቶች",
+    "incidents": "አደጋዎች", "claims": "የኢንሹራንስ ጥያቄዎች", "fines": "የትራፊክ ቅጣቶች", "feedback": "የተሳፋሪ አስተያየት",
+    "tracking": "የተሽከርካሪ ክትትል", "geofences": "ጂኦፌንሲንግ",
+    "users": "ተጠቃሚዎች እና ሚናዎች", "roles": "ሚናዎች እና ፈቃዶች", "departments": "ዲፓርትመንቶች", "auditLogs": "የእንቅስቃሴ መዝገብ",
+    "notifications": "ማሳወቂያዎች", "reports": "ሪፖርቶች", "announcements": "ማስታወቂያዎች", "contactMessages": "የመልዕክት ሳጥን",
+    "profile": "የእኔ መገለጫ", "changePassword": "የይለፍ ቃል ቀይር"
+  },
+  "menuGroup": {
+    "trips": "ጉዞ", "fleet": "ተሽከርካሪ አስተዳደር", "operations": "ክንውኖች", "maintenance": "ጥገና", "inventory": "ክምችት",
+    "gate": "የደህንነት በር", "finance": "ፋይናንስ", "safety": "ደህንነት", "tracking": "ክትትል", "admin": "አስተዳደር"
+  },
+  "publicMenu": {
+    "home": "ዋና ገጽ", "about": "ስለ እኛ", "shuttle": "የግቢ ሹትል ሰንጠረዥ", "news": "ማስታወቂያዎች", "feedback": "አስተያየት", "contact": "አግኙን"
+  },
+  "crumb": { "new": "አዲስ", "edit": "አስተካክል", "details": "ዝርዝር", "flags": "ጥርጣሬዎች", "efficiency": "ቅልጥፍና" },
+  "public": {
+    "tagline": "ዘመናዊ፣ ደህንነቱ የተጠበቀ እና ግልጽ የግቢ ትራንስፖርት",
+    "footerAbout": "የሃዋሳ ዩኒቨርሲቲ ትራንስፖርት ዳይሬክቶሬት ተሽከርካሪዎችን፣ ጉዞዎችን፣ ነዳጅን እና ጥገናን በአንድ ሲስተም ያስተዳድራል።",
+    "address": "ሃዋሳ ዩኒቨርሲቲ፣ ሲዳማ ክልል፣ ኢትዮጵያ",
+    "quickLinks": "ፈጣን አገናኞች", "rights": "መብቱ በህግ የተጠበቀ ነው።", "openDashboard": "ዳሽቦርድ ክፈት", "signIn": "ግባ"
+  },
+  "auth": { "backToSite": "ወደ ድር ጣቢያው ተመለስ" },
+  "days": { "Mon": "ሰኞ", "Tue": "ማክሰኞ", "Wed": "ረቡዕ", "Thu": "ሐሙስ", "Fri": "አርብ", "Sat": "ቅዳሜ", "Sun": "እሁድ" }
+}

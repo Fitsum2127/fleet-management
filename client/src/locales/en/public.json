@@ -1,0 +1,130 @@
+{
+  "pub": {
+    "home": {
+      "badge": "Hawassa University Transport Directorate",
+      "title": "Smart, safe and transparent campus transport",
+      "subtitle": "Request a vehicle, follow your trip, ride the campus shuttle and share your feedback, all in one place.",
+      "ctaSignIn": "Sign in to request a vehicle",
+      "ctaDashboard": "Open my dashboard",
+      "ctaShuttle": "Shuttle timetable",
+      "stat": { "vehicles": "Vehicles", "drivers": "Active drivers", "trips": "Completed trips", "km": "Kilometers driven", "rating": "Passenger rating" },
+      "featuresTitle": "One system for the whole fleet",
+      "featuresSubtitle": "From the first request to the gate pass and the final report.",
+      "f": {
+        "requests": { "title": "Trip requests and approval", "text": "Staff request a vehicle, the department head approves, and the Transport Directorate assigns a vehicle and a driver." },
+        "tracking": { "title": "Live vehicle tracking", "text": "See vehicles on the map and get alerts when one leaves its allowed zone or route." },
+        "fuel": { "title": "Fuel control", "text": "Digital fuel vouchers, department quotas and automatic red flags for suspicious fill-ups." },
+        "maintenance": { "title": "Maintenance and spare parts", "text": "Service reminders, work orders, spare parts stock and garage warranties." },
+        "gate": { "title": "QR gate pass", "text": "Every approved trip gets a signed QR code that the security gate scans when the vehicle leaves and returns." },
+        "feedback": { "title": "Passenger feedback", "text": "Rate your ride in seconds. Ratings feed the driver safety scorecard." }
+      },
+      "stepsTitle": "How a trip request works",
+      "step": {
+        "submit": { "title": "Submit", "text": "Staff fill in the destination, date, passengers and purpose." },
+        "head": { "title": "Department approval", "text": "The department head reviews and approves the request." },
+        "assign": { "title": "Vehicle and driver", "text": "The Fleet Manager assigns an available vehicle and a qualified driver." },
+        "pass": { "title": "Gate pass", "text": "The driver receives a QR gate pass and the trip is recorded from exit to return." }
+      },
+      "newsTitle": "Latest announcements",
+      "newsAll": "All announcements",
+      "newsEmpty": "No announcements yet.",
+      "feedbackTitle": "Tell us about your ride",
+      "feedbackText": "Your rating helps us keep drivers safe and vehicles clean. It takes less than a minute and needs no account.",
+      "feedbackCta": "Give feedback"
+    },
+    "about": {
+      "title": "About the system",
+      "subtitle": "How the Hawassa University Transport Directorate manages its fleet.",
+      "missionTitle": "Our mission",
+      "missionText": "To provide reliable, safe and well-documented transport for teaching, research, health services and administration across all Hawassa University campuses.",
+      "missionText2": "This system replaces paper forms and phone calls with one transparent workflow that every department can follow.",
+      "coverTitle": "What the system covers",
+      "cover1": "Trip requests, approvals, dispatch and QR gate passes",
+      "cover2": "Vehicles, drivers, documents and expiry alerts",
+      "cover3": "Fuel vouchers, quotas and anomaly detection",
+      "cover4": "Maintenance, spare parts, tires and batteries",
+      "cover5": "Accidents, insurance claims, fines and budgets",
+      "valuesTitle": "Our values",
+      "value": {
+        "safety": { "title": "Safety first", "text": "Pre-trip inspections and automatic blocking of unsafe vehicles." },
+        "transparency": { "title": "Transparency", "text": "Every approval, change and expense is recorded and traceable." },
+        "efficiency": { "title": "Efficiency", "text": "Trip pooling, fuel control and preventive maintenance reduce cost per kilometer." },
+        "service": { "title": "Service", "text": "Passengers and departments can follow requests and give feedback at any time." }
+      },
+      "rolesTitle": "Who uses the system",
+      "rolesIntro": "Each person sees only the pages and actions that belong to their role.",
+      "role": {
+        "system_admin": "Manages users, roles, departments and the audit log.",
+        "fleet_manager": "Approves requests, assigns vehicles and drivers, and follows alerts and reports.",
+        "department_head": "Requests vehicles, approves staff requests and follows the department budget.",
+        "driver": "Sees assigned trips, completes inspections and records fuel, odometer and incidents.",
+        "mechanic": "Handles work orders, service schedules, spare parts, tires and batteries.",
+        "gatekeeper": "Scans gate passes when vehicles leave and return.",
+        "finance": "Approves fuel vouchers, external repair costs, purchases and per diem.",
+        "storekeeper": "Manages spare parts, tires and batteries stock and fulfils part requests."
+      }
+    },
+    "shuttle": {
+      "title": "Campus shuttle timetable",
+      "subtitle": "Shuttle buses between Main Campus, the Institute of Technology, the Agriculture Campus and the Referral Hospital.",
+      "allRoutes": "All routes",
+      "allDays": "All days",
+      "today": "Today",
+      "stops": "Stops",
+      "next": "Next departure",
+      "noTimes": "No departures on the selected day.",
+      "empty": "No shuttle routes found",
+      "emptyHint": "Try another day or route."
+    },
+    "news": {
+      "title": "Announcements",
+      "subtitle": "News and notices from the Transport Directorate.",
+      "search": "Search announcements...",
+      "empty": "No announcements found",
+      "readMore": "Read more",
+      "readLess": "Show less",
+      "postedOn": "Posted on"
+    },
+    "feedback": {
+      "title": "Passenger feedback",
+      "subtitle": "Tell us how your ride was. No account is needed.",
+      "kind": { "vehicle": "Vehicle", "route": "Shuttle route" },
+      "vehicle": "Which vehicle?",
+      "route": "Which shuttle route?",
+      "rating": "Your rating",
+      "ratingRequired": "Please choose a rating",
+      "stars": { "1": "Very poor", "2": "Poor", "3": "Fair", "4": "Good", "5": "Excellent" },
+      "category": "What is it about?",
+      "comment": "Comment (optional)",
+      "commentPlaceholder": "Tell us what went well or what we should improve",
+      "contact": "Phone or email (optional)",
+      "contactHint": "Only if you want us to reply.",
+      "submit": "Send feedback",
+      "sending": "Sending...",
+      "thanksTitle": "Thank you!",
+      "thanksText": "Your feedback was sent to the Fleet Manager.",
+      "another": "Send another response",
+      "qrHint": "Tip: scan the QR code inside the vehicle to open this form with the vehicle already selected."
+    },
+    "contact": {
+      "title": "Contact us",
+      "subtitle": "Questions about transport, lost items or the shuttle service? Send us a message.",
+      "info": { "address": "Address", "phone": "Phone", "email": "Email", "hours": "Office hours" },
+      "infoText": {
+        "address": "Transport Directorate, Hawassa University, Sidama Region, Ethiopia",
+        "phone": "+251 46 220 0000",
+        "email": "transport@hawassa.edu.et",
+        "hours": "Monday to Friday, 8:30 - 17:30"
+      },
+      "name": "Your name",
+      "email": "Your email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending...",
+      "thanksTitle": "Message sent",
+      "thanksText": "Thank you. The Transport Directorate will get back to you soon.",
+      "another": "Send another message"
+    }
+  }
+}

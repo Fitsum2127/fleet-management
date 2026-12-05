@@ -1,0 +1,54 @@
+{
+  "common": {
+    "create": "Create", "update": "Update", "new": "New", "details": "Details", "back": "Back", "home": "Home",
+    "deleteTitle": "Delete record",
+    "deleteMsg": "Are you sure you want to delete {{name}}? This cannot be undone.",
+    "deleted": "Deleted successfully", "saved": "Saved successfully", "created": "Created successfully", "updated": "Updated successfully",
+    "export": "Export", "download": "Download", "upload": "Upload",
+    "chooseFile": "Choose a file", "dragDrop": "or drag and drop it here", "remove": "Remove", "currentFile": "Current file",
+    "yes": "Yes", "no": "No", "apply": "Apply", "clear": "Clear filters", "print": "Print",
+    "showing": "Showing {{from}}-{{to}} of {{total}}", "first": "First page", "last": "Last page",
+    "description": "Description", "notes": "Notes", "amount": "Amount", "type": "Type", "priority": "Priority",
+    "date": "Date", "time": "Time", "reason": "Reason", "comment": "Comment", "optional": "Optional",
+    "somethingWrong": "Something went wrong on this page", "reload": "Reload page",
+    "searchEverything": "Search pages and vehicles...", "pages": "Pages", "vehicles": "Vehicles", "noResults": "No results"
+  },
+  "menu": {
+    "dashboard": "Dashboard", "tripRequests": "Trip Requests", "requestVehicle": "Request Vehicle", "myRequests": "My Trip Requests",
+    "dispatch": "Trip Dispatch", "trips": "Trips", "myTrips": "Assigned Trips", "pooling": "Trip Pooling", "shuttleManage": "Campus Shuttle",
+    "vehicles": "Vehicles", "drivers": "Drivers", "vehicleDocuments": "Vehicle Documents", "leaves": "Driver Leave",
+    "shifts": "Shifts & Overtime", "scorecard": "Safety Scorecard", "alerts": "Vehicle Alerts",
+    "preTrip": "Pre-Trip Inspection", "postTrip": "Post-Trip Inspection", "inspections": "Inspections", "odometerLogs": "Odometer Logs",
+    "fuelLogs": "Fuel Logs", "fuelFlags": "Fuel Red Flags", "fuelEfficiency": "Fuel Efficiency", "breakdown": "Breakdown Reports",
+    "vouchers": "Fuel Vouchers", "quotas": "Fuel Quotas",
+    "maintenance": "Maintenance", "maintenanceSchedules": "Service Schedules", "repairHistory": "Repair History",
+    "tires": "Tires", "batteries": "Batteries", "vendors": "Garage Vendors", "warranties": "Warranties",
+    "inventory": "Spare Parts", "partRequests": "Parts Requests", "purchaseRequests": "Purchase Requests",
+    "stockHistory": "Stock History", "stockIn": "Stock In", "stockOut": "Stock Out",
+    "gatePass": "Gate Pass Verification", "gateHistory": "Gate History", "gatePasses": "Gate Passes",
+    "fuelExpenses": "Fuel Expenses", "repairExpenses": "Repair Expenses", "partPurchases": "Spare Part Purchases",
+    "perDiem": "Driver Per Diem", "budgets": "Department Budgets", "expenses": "Expenses", "costPerKm": "Cost per Km",
+    "depreciation": "Depreciation", "financialReports": "Financial Reports",
+    "incidents": "Accidents", "claims": "Insurance Claims", "fines": "Traffic Violations", "feedback": "Passenger Feedback",
+    "tracking": "Fleet Tracking", "geofences": "Geofencing",
+    "users": "Users & Roles", "roles": "Roles & Permissions", "departments": "Departments", "auditLogs": "Audit Log",
+    "notifications": "Notifications", "reports": "Reports", "announcements": "Announcements", "contactMessages": "Contact Messages",
+    "profile": "My Profile", "changePassword": "Change Password"
+  },
+  "menuGroup": {
+    "trips": "Trips", "fleet": "Fleet", "operations": "Operations", "maintenance": "Maintenance", "inventory": "Inventory",
+    "gate": "Security Gate", "finance": "Finance", "safety": "Safety", "tracking": "Tracking", "admin": "Administration"
+  },
+  "publicMenu": {
+    "home": "Home", "about": "About", "shuttle": "Shuttle Timetable", "news": "Announcements", "feedback": "Feedback", "contact": "Contact"
+  },
+  "crumb": { "new": "New", "edit": "Edit", "details": "Details", "flags": "Red flags", "efficiency": "Efficiency" },
+  "public": {
+    "tagline": "Smart, safe and transparent campus transport",
+    "footerAbout": "The Hawassa University Transport Directorate manages vehicles, trips, fuel and maintenance in one system.",
+    "address": "Hawassa University, Sidama Region, Ethiopia",
+    "quickLinks": "Quick links", "rights": "All rights reserved.", "openDashboard": "Open dashboard", "signIn": "Sign in"
+  },
+  "auth": { "backToSite": "Back to website" },
+  "days": { "Mon": "Mon", "Tue": "Tue", "Wed": "Wed", "Thu": "Thu", "Fri": "Fri", "Sat": "Sat", "Sun": "Sun" }
+}
