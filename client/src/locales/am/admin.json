@@ -1,0 +1,61 @@
+{
+  "common": { "loadFailed": "ይህን ገጽ መጫን አልተቻለም", "retry": "እንደገና ሞክር" },
+  "dash": {
+    "totalFleet": "ጠቅላላ ተሽከርካሪዎች", "activeVehicles": "በመንገድ ላይ ያሉ ተሽከርካሪዎች", "drivers": "አሽከርካሪዎች",
+    "openAlerts": "ክፍት ማንቂያዎች", "fleetByStatus": "ተሽከርካሪዎች በሁኔታ"
+  },
+  "perm": {
+    "subtitle": "እያንዳንዱ ሚና የትኞቹን ሞጁሎች መጠቀም እንደሚችል ይምረጡ",
+    "hint": "እነዚህ ቅንብሮች ከሚና ላይ መዳረሻን ብቻ ማስወገድ ይችላሉ። አንድ ሚና በነባሪነት የማይጠቀምበትን ሞጁል ማብራት አይቻልም። ለውጦች በ15 ሰከንድ ገደማ ውስጥ ይተገበራሉ።",
+    "locked": "የሲስተም አስተዳዳሪ ሚና ሁልጊዜ ሙሉ መዳረሻ አለው፤ ሊቀየር አይችልም።",
+    "module": "ሞጁል", "view": "ማየት", "create": "መፍጠር", "edit": "ማስተካከል", "delete": "መሰረዝ",
+    "customized": "የተበጀ", "reset": "ወደ ነባሪ መልስ", "resetDone": "ፈቃዶች ወደ ነባሪ ተመልሰዋል",
+    "resetTitle": "ፈቃዶችን ዳግም አስጀምር",
+    "resetMsg": "ለ{{role}} የተበጁ ቅንብሮች በሙሉ ተወግደው ነባሪው መዳረሻ ይሆናል።",
+    "users": "{{count}} ተጠቃሚ(ዎች) ይህ ሚና አላቸው"
+  },
+  "modules": {
+    "vehicles": "ተሽከርካሪዎች", "documents": "የተሽከርካሪ ሰነዶች", "drivers": "አሽከርካሪዎች", "leaves": "የአሽከርካሪ ፈቃድ",
+    "trip-requests": "የጉዞ ጥያቄዎች", "trips": "ጉዞዎች", "gate": "የመውጫ ፈቃድ እና የበር መዝገብ", "fuel": "የነዳጅ መዝገብ",
+    "inspections": "ፍተሻዎች", "maintenance": "ጥገና እና የሥራ ትዕዛዞች", "parts": "መለዋወጫ",
+    "parts-requests": "የመለዋወጫ ጥያቄዎች", "purchase-requests": "የግዢ ጥያቄዎች", "vendors": "የጋራዥ አቅራቢዎች",
+    "vouchers": "የነዳጅ ቫውቸሮች", "fuel-quotas": "የነዳጅ ኮታ", "tires": "ጎማዎች", "batteries": "ባትሪዎች",
+    "incidents": "አደጋዎች", "claims": "የኢንሹራንስ ጥያቄዎች", "fines": "የትራፊክ ቅጣቶች", "budgets": "በጀት",
+    "expenses": "ወጪዎች", "per-diem": "ውሎ አበል", "shifts": "ፈረቃ እና ትርፍ ሰዓት", "scorecard": "የደህንነት ውጤት",
+    "feedback": "የተሳፋሪ አስተያየት", "gps": "የGPS ክትትል", "geofences": "ጂኦፌንሲንግ", "alerts": "ማንቂያዎች",
+    "reports": "ሪፖርቶች", "announcements": "ማስታወቂያዎች", "contact": "የመልዕክት ሳጥን", "dashboards": "ዳሽቦርዶች"
+  },
+  "dept": {
+    "subtitle": "ኮሌጆች እና ዲፓርትመንቶች፣ እንዲሁም ኃላፊዎቻቸው",
+    "add": "ዲፓርትመንት ጨምር", "edit": "ዲፓርትመንት አስተካክል", "nameEn": "ስም (እንግሊዝኛ)", "nameAm": "ስም (አማርኛ)",
+    "headHint": "ንቁ የሆኑ የመምሪያ ኃላፊ ሚና ያላቸው ተጠቃሚዎች ብቻ ሊመረጡ ይችላሉ።",
+    "col": { "code": "ኮድ", "name": "ስም", "head": "የመምሪያ ኃላፊ", "users": "ተጠቃሚዎች", "vehicles": "ተሽከርካሪዎች" }
+  },
+  "notifPage": { "subtitle": "{{count}} ያልተነበቡ", "latest": "የቅርብ ጊዜ 30 ማሳወቂያዎችዎ ይታያሉ።" },
+  "reports": {
+    "subtitle": "ሪፖርት ያውጡ፣ ከዚያ እንደ PDF ወይም Excel ይላኩ",
+    "from": "ከ", "to": "እስከ", "generate": "አውጣ", "total": "ጠቅላላ",
+    "emptyHint": "ለዚህ ጊዜ ምንም መዝገብ አልተገኘም።",
+    "limited": "ከ{{total}} ረድፎች የመጀመሪያዎቹ {{max}} ይታያሉ። ሁሉንም ለማየት ሪፖርቱን ይላኩ።",
+    "englishNote": "የሪፖርት አምዶች እና የተላኩ ፋይሎች በእንግሊዝኛ ናቸው።",
+    "fuel": "የነዳጅ ሪፖርት", "maintenance": "የጥገና ሪፖርት", "trips": "የጉዞ ሪፖርት", "cost-per-km": "በኪሎ ሜትር ወጪ",
+    "drivers": "የአሽከርካሪ ሪፖርት", "department-usage": "የመምሪያ አጠቃቀም", "expenses": "የወጪ ሪፖርት", "inventory": "የመለዋወጫ ክምችት"
+  },
+  "announce": {
+    "subtitle": "ለሰራተኞች፣ ለአሽከርካሪዎች እና ለህዝብ የሚሆኑ ዜናዎች እና ማሳወቂያዎች",
+    "add": "አዲስ ማስታወቂያ", "edit": "ማስታወቂያ አስተካክል", "body": "መልዕክት", "published": "ታትሟል", "draft": "ረቂቅ",
+    "publishNow": "አሁን አትም እና ታዳሚውን አሳውቅ",
+    "col": { "title": "ርዕስ", "audience": "ታዳሚ", "author": "ጸሐፊ" }
+  },
+  "audience": { "all": "ሁሉም (ህዝብ)", "staff": "ሰራተኞች", "drivers": "አሽከርካሪዎች" },
+  "contactPage": {
+    "subtitle": "ከህዝብ የመገናኛ ቅጽ የተላኩ መልዕክቶች",
+    "markRead": "እንደተነበበ ምልክት አድርግ", "marked": "እንደተነበበ ምልክት ተደርጓል", "reply": "በኢሜይል መልስ",
+    "col": { "from": "ከ", "subject": "ርዕስ", "message": "መልዕክት" }
+  },
+  "qr": {
+    "scanToRate": "ይህን ጉዞ ለመገምገም ይቃኙ", "howTo": "የስልክዎን ካሜራ ወደ ኮዱ ያዙሩ እና በሰከንዶች ውስጥ አስተያየትዎን ይስጡ።",
+    "print": "QR ኮድ አትም",
+    "addressNote": "ኮዱ የዚህን ድር ጣቢያ አድራሻ ይጠቀማል። ሲስተሙ በመጨረሻው አድራሻው ላይ ከተጫነ በኋላ ያትሙት።"
+  }
+}

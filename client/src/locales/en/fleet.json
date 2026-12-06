@@ -1,0 +1,65 @@
+{
+  "veh": {
+    "subtitle": "All university vehicles, their status and value",
+    "search": "Search plate, make, model or chassis...",
+    "add": "Add vehicle", "edit": "Edit vehicle", "addSubtitle": "Register a new vehicle", "changeStatus": "Change status",
+    "statusChanged": "Vehicle status updated", "disposal": "Review for disposal", "years": "years",
+    "stat": { "total": "Total vehicles" },
+    "col": { "plate": "Vehicle", "type": "Type", "seats": "Seats", "fuel": "Fuel", "odometer": "Odometer (km)", "bookValue": "Book value", "review": "Lifecycle" },
+    "f": {
+      "plate": "Plate number", "make": "Make", "model": "Model", "year": "Year", "type": "Vehicle type", "fuelType": "Fuel type",
+      "seats": "Seats", "tank": "Tank capacity (L)", "chassis": "Chassis number", "engine": "Engine number",
+      "odometer": "Current odometer (km)", "purchaseDate": "Purchase date", "purchasePrice": "Purchase price (ETB)",
+      "salvage": "Salvage value (ETB)", "life": "Useful life (years)", "photo": "Photo"
+    },
+    "tab": { "overview": "Overview", "documents": "Documents", "cost": "Cost and depreciation", "qr": "Feedback QR code" },
+    "stats": { "trips": "Completed trips", "km": "Kilometers driven", "fuelCost": "Fuel cost", "maintenanceCost": "Maintenance cost" },
+    "cost": { "age": "Age", "annual": "Annual depreciation", "accumulated": "Accumulated depreciation", "bookValue": "Current book value", "maintenance": "Total maintenance cost" },
+    "disposalTitle": "Recommended for disposal or auction",
+    "disposalText": "This vehicle has reached at least one lifecycle limit:",
+    "reason": { "age": "Close to or past its useful life", "odometer": "Odometer is above 300,000 km", "maintenance_cost": "Maintenance cost is above 60% of the purchase price" },
+    "noDocs": "No documents uploaded for this vehicle.", "manageDocs": "Manage documents"
+  },
+  "doc": {
+    "subtitle": "Libre, insurance, annual inspection (Bolo) and road permit documents",
+    "search": "Search plate, number or file...", "add": "Upload document", "edit": "Edit document", "view": "View",
+    "expiryHint": "Alerts are sent 30, 15 and 7 days before this date.",
+    "fileHint": "PDF or image, up to 10 MB. When editing, leave empty to keep the current file.",
+    "col": { "vehicle": "Vehicle", "type": "Document", "number": "Number", "issued": "Issued", "expires": "Expires", "file": "File" }
+  },
+  "docStatus": {
+    "valid": "Valid", "expiring": "Expiring soon", "critical": "Expires this week", "expired": "Expired", "no_expiry": "No expiry",
+    "daysLeft": "{{days}} d left"
+  },
+  "drv": {
+    "subtitle": "Driver profiles, licenses and availability",
+    "search": "Search name, license or employee ID...", "add": "Add driver", "edit": "Edit driver", "addSubtitle": "Register a new driver and create their login",
+    "onLeave": "On leave", "licenseExpiring": "Expiring in 60 days", "licenseExpired": "Expired",
+    "col": { "name": "Driver", "license": "License", "expiry": "License expiry", "vehicle": "Vehicle", "leave": "Leave" },
+    "f": {
+      "name": "Full name", "employeeId": "Employee ID", "license": "License number", "grade": "License grade",
+      "licenseExpiry": "License expiry date", "hireDate": "Hire date", "vehicle": "Assigned vehicle", "address": "Address",
+      "password": "Initial password", "passwordHint": "Leave empty to generate a random password.", "photo": "Photo"
+    },
+    "section": { "info": "Driver information", "leaves": "Recent leave" },
+    "stats": { "score": "Safety score", "trips": "Completed trips", "km": "Kilometers driven", "rating": "Passenger rating ({{reviews}} reviews)", "fines": "Traffic fines", "incidents": "Accidents" },
+    "noLeaves": "No leave requests."
+  },
+  "alertsPage": {
+    "subtitle": "Document expiry, service reminders, geofence and stock alerts",
+    "search": "Search by vehicle...", "resolve": "Mark as resolved", "resolved": "Alert resolved",
+    "runChecks": "Run checks now", "checksDone": "Checks completed",
+    "resolveAll": "Resolve all", "resolveAllMsg": "All open alerts will be marked as resolved. Continue?", "allResolved": "All alerts resolved",
+    "stat": { "open": "Open alerts", "danger": "Critical", "documents": "Documents and licenses", "tracking": "Tracking alerts" },
+    "col": { "type": "Type", "severity": "Severity", "title": "Alert", "vehicle": "Vehicle" }
+  },
+  "fdash": {
+    "subtitle": "Fleet overview and what needs your attention today",
+    "emergencyBanner": "{{count}} emergency trip request(s) waiting for dispatch",
+    "pendingRequests": "Requests to dispatch", "activeTrips": "Active trips today", "docsExpiring": "Documents expiring", "fuelFlags": "Fuel red flags",
+    "serviceOverdue": "Services overdue", "serviceDueSoon": "Services due soon",
+    "costsTitle": "Fuel and maintenance cost (last 12 months)", "fuel": "Fuel", "maintenance": "Maintenance",
+    "pendingTitle": "Trip requests waiting for you", "noPending": "No requests are waiting.", "passengers": "{{count}} passenger(s)",
+    "attentionTitle": "Needs attention", "alertsTitle": "Latest alerts", "noAlerts": "No open alerts."
+  }
+}

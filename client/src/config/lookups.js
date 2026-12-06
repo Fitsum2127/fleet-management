@@ -16,6 +16,10 @@ export const LOOKUPS = {
     url: '/lookups/departments',
     label: (r, ctx) => localName(r, 'name', ctx.lang),
   },
+  headCandidates: {
+    url: '/departments/head-candidates',
+    label: (r) => `${r.full_name} (${r.email})`,
+  },
   roles: {
     url: '/lookups/roles',
     label: (r, ctx) => ctx.t(`roles.${r.code}`, { defaultValue: r.name }),

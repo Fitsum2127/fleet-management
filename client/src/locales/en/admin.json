@@ -1,0 +1,61 @@
+{
+  "common": { "loadFailed": "Could not load this page", "retry": "Try again" },
+  "dash": {
+    "totalFleet": "Total fleet", "activeVehicles": "Vehicles on the road", "drivers": "Drivers",
+    "openAlerts": "Open alerts", "fleetByStatus": "Fleet by status"
+  },
+  "perm": {
+    "subtitle": "Choose which modules each role can use",
+    "hint": "These settings can only remove access from a role. A module that a role does not use by default cannot be switched on. Changes apply within about 15 seconds.",
+    "locked": "The System Admin role always has full access and cannot be changed.",
+    "module": "Module", "view": "View", "create": "Create", "edit": "Edit", "delete": "Delete",
+    "customized": "custom", "reset": "Reset to default", "resetDone": "Permissions reset to default",
+    "resetTitle": "Reset permissions",
+    "resetMsg": "All custom settings for {{role}} will be removed and the default access will be used.",
+    "users": "{{count}} user(s) with this role"
+  },
+  "modules": {
+    "vehicles": "Vehicles", "documents": "Vehicle documents", "drivers": "Drivers", "leaves": "Driver leave",
+    "trip-requests": "Trip requests", "trips": "Trips", "gate": "Gate pass and gate log", "fuel": "Fuel logs",
+    "inspections": "Inspections", "maintenance": "Maintenance and work orders", "parts": "Spare parts",
+    "parts-requests": "Parts requests", "purchase-requests": "Purchase requests", "vendors": "Garage vendors",
+    "vouchers": "Fuel vouchers", "fuel-quotas": "Fuel quotas", "tires": "Tires", "batteries": "Batteries",
+    "incidents": "Accidents", "claims": "Insurance claims", "fines": "Traffic fines", "budgets": "Budgets",
+    "expenses": "Expenses", "per-diem": "Per diem", "shifts": "Shifts and overtime", "scorecard": "Safety scorecard",
+    "feedback": "Passenger feedback", "gps": "GPS tracking", "geofences": "Geofencing", "alerts": "Alerts",
+    "reports": "Reports", "announcements": "Announcements", "contact": "Contact messages", "dashboards": "Dashboards"
+  },
+  "dept": {
+    "subtitle": "Colleges and departments, and who heads each one",
+    "add": "Add department", "edit": "Edit department", "nameEn": "Name (English)", "nameAm": "Name (Amharic)",
+    "headHint": "Only active users with the Department Head role can be chosen.",
+    "col": { "code": "Code", "name": "Name", "head": "Department head", "users": "Users", "vehicles": "Vehicles" }
+  },
+  "notifPage": { "subtitle": "{{count}} unread", "latest": "Showing your latest 30 notifications." },
+  "reports": {
+    "subtitle": "Run a report, then export it as PDF or Excel",
+    "from": "From", "to": "To", "generate": "Generate", "total": "TOTAL",
+    "emptyHint": "No records found for this period.",
+    "limited": "Showing the first {{max}} of {{total}} rows. Export the report to see all of them.",
+    "englishNote": "Report columns and exported files are in English.",
+    "fuel": "Fuel report", "maintenance": "Maintenance report", "trips": "Trip report", "cost-per-km": "Cost per kilometer",
+    "drivers": "Driver report", "department-usage": "Department usage", "expenses": "Expense report", "inventory": "Spare parts inventory"
+  },
+  "announce": {
+    "subtitle": "News and notices for staff, drivers and the public",
+    "add": "New announcement", "edit": "Edit announcement", "body": "Message", "published": "Published", "draft": "Draft",
+    "publishNow": "Publish now and notify the audience",
+    "col": { "title": "Title", "audience": "Audience", "author": "Author" }
+  },
+  "audience": { "all": "Everyone (public)", "staff": "Staff", "drivers": "Drivers" },
+  "contactPage": {
+    "subtitle": "Messages sent from the public contact form",
+    "markRead": "Mark as read", "marked": "Marked as read", "reply": "Reply by email",
+    "col": { "from": "From", "subject": "Subject", "message": "Message" }
+  },
+  "qr": {
+    "scanToRate": "Scan to rate this ride", "howTo": "Point your phone camera at the code and give your feedback in seconds.",
+    "print": "Print QR code",
+    "addressNote": "The code uses this website's address. Print it after the system is installed on its final address."
+  }
+}

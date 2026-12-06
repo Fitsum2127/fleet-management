@@ -1,0 +1,65 @@
+{
+  "veh": {
+    "subtitle": "የዩኒቨርሲቲው ተሽከርካሪዎች በሙሉ፣ ሁኔታቸው እና ዋጋቸው",
+    "search": "ታርጋ፣ አምራች፣ ሞዴል ወይም ሻሲ ፈልግ...",
+    "add": "ተሽከርካሪ ጨምር", "edit": "ተሽከርካሪ አስተካክል", "addSubtitle": "አዲስ ተሽከርካሪ ይመዝግቡ", "changeStatus": "ሁኔታ ቀይር",
+    "statusChanged": "የተሽከርካሪ ሁኔታ ተዘምኗል", "disposal": "ለማስወገድ ይታይ", "years": "ዓመታት",
+    "stat": { "total": "ጠቅላላ ተሽከርካሪዎች" },
+    "col": { "plate": "ተሽከርካሪ", "type": "ዓይነት", "seats": "መቀመጫ", "fuel": "ነዳጅ", "odometer": "ኦዶሜትር (ኪ.ሜ)", "bookValue": "የመጽሐፍ ዋጋ", "review": "የአገልግሎት ዘመን" },
+    "f": {
+      "plate": "የታርጋ ቁጥር", "make": "አምራች", "model": "ሞዴል", "year": "ዓመት", "type": "የተሽከርካሪ ዓይነት", "fuelType": "የነዳጅ ዓይነት",
+      "seats": "መቀመጫ", "tank": "የታንከር መጠን (ሊትር)", "chassis": "የሻሲ ቁጥር", "engine": "የሞተር ቁጥር",
+      "odometer": "አሁን ያለው ኦዶሜትር (ኪ.ሜ)", "purchaseDate": "የግዢ ቀን", "purchasePrice": "የግዢ ዋጋ (ብር)",
+      "salvage": "የተረፈ ዋጋ (ብር)", "life": "ጠቃሚ ዕድሜ (ዓመታት)", "photo": "ፎቶ"
+    },
+    "tab": { "overview": "አጠቃላይ እይታ", "documents": "ሰነዶች", "cost": "ወጪ እና የዋጋ ቅናሽ", "qr": "የአስተያየት QR ኮድ" },
+    "stats": { "trips": "የተጠናቀቁ ጉዞዎች", "km": "የተጓዘ ኪሎ ሜትር", "fuelCost": "የነዳጅ ወጪ", "maintenanceCost": "የጥገና ወጪ" },
+    "cost": { "age": "ዕድሜ", "annual": "ዓመታዊ የዋጋ ቅናሽ", "accumulated": "የተጠራቀመ የዋጋ ቅናሽ", "bookValue": "አሁን ያለው የመጽሐፍ ዋጋ", "maintenance": "ጠቅላላ የጥገና ወጪ" },
+    "disposalTitle": "ለማስወገድ ወይም ለጨረታ ይመከራል",
+    "disposalText": "ይህ ተሽከርካሪ ቢያንስ አንድ የአገልግሎት ዘመን ገደብ ደርሷል፦",
+    "reason": { "age": "ጠቃሚ ዕድሜው ሊያልቅ ደርሷል ወይም አልፏል", "odometer": "ኦዶሜትሩ ከ300,000 ኪ.ሜ በላይ ነው", "maintenance_cost": "የጥገና ወጪው ከግዢ ዋጋ 60% በላይ ነው" },
+    "noDocs": "ለዚህ ተሽከርካሪ ምንም ሰነድ አልተጫነም።", "manageDocs": "ሰነዶችን አስተዳድር"
+  },
+  "doc": {
+    "subtitle": "የሊብሬ፣ የኢንሹራንስ፣ የዓመታዊ ፍተሻ (ቦሎ) እና የመንገድ ፈቃድ ሰነዶች",
+    "search": "ታርጋ፣ ቁጥር ወይም ፋይል ፈልግ...", "add": "ሰነድ ጫን", "edit": "ሰነድ አስተካክል", "view": "እይ",
+    "expiryHint": "ከዚህ ቀን 30፣ 15 እና 7 ቀናት በፊት ማንቂያ ይላካል።",
+    "fileHint": "PDF ወይም ምስል፣ እስከ 10 ሜባ። ሲያስተካክሉ አሁን ያለውን ፋይል ለማቆየት ባዶ ይተዉት።",
+    "col": { "vehicle": "ተሽከርካሪ", "type": "ሰነድ", "number": "ቁጥር", "issued": "የተሰጠበት", "expires": "የሚያበቃበት", "file": "ፋይል" }
+  },
+  "docStatus": {
+    "valid": "ትክክለኛ", "expiring": "በቅርቡ ያበቃል", "critical": "በዚህ ሳምንት ያበቃል", "expired": "ጊዜው አልፏል", "no_expiry": "ማብቂያ የለውም",
+    "daysLeft": "{{days}} ቀን ይቀራል"
+  },
+  "drv": {
+    "subtitle": "የአሽከርካሪ መገለጫዎች፣ መንጃ ፈቃዶች እና ዝግጁነት",
+    "search": "ስም፣ መንጃ ፈቃድ ወይም የሰራተኛ መታወቂያ ፈልግ...", "add": "አሽከርካሪ ጨምር", "edit": "አሽከርካሪ አስተካክል", "addSubtitle": "አዲስ አሽከርካሪ ይመዝግቡ እና መግቢያቸውን ይፍጠሩ",
+    "onLeave": "በፈቃድ ላይ", "licenseExpiring": "በ60 ቀን ውስጥ ያበቃል", "licenseExpired": "ጊዜው አልፏል",
+    "col": { "name": "አሽከርካሪ", "license": "መንጃ ፈቃድ", "expiry": "የመንጃ ፈቃድ ማብቂያ", "vehicle": "ተሽከርካሪ", "leave": "ፈቃድ" },
+    "f": {
+      "name": "ሙሉ ስም", "employeeId": "የሰራተኛ መታወቂያ", "license": "የመንጃ ፈቃድ ቁጥር", "grade": "የመንጃ ፈቃድ ደረጃ",
+      "licenseExpiry": "የመንጃ ፈቃድ ማብቂያ ቀን", "hireDate": "የቅጥር ቀን", "vehicle": "የተመደበ ተሽከርካሪ", "address": "አድራሻ",
+      "password": "የመጀመሪያ የይለፍ ቃል", "passwordHint": "ለዘፈቀደ የይለፍ ቃል ባዶ ይተዉት።", "photo": "ፎቶ"
+    },
+    "section": { "info": "የአሽከርካሪ መረጃ", "leaves": "የቅርብ ጊዜ ፈቃድ" },
+    "stats": { "score": "የደህንነት ውጤት", "trips": "የተጠናቀቁ ጉዞዎች", "km": "የተጓዘ ኪሎ ሜትር", "rating": "የተሳፋሪ ደረጃ ({{reviews}} አስተያየቶች)", "fines": "የትራፊክ ቅጣቶች", "incidents": "አደጋዎች" },
+    "noLeaves": "ምንም የፈቃድ ጥያቄ የለም።"
+  },
+  "alertsPage": {
+    "subtitle": "የሰነድ ማብቂያ፣ የአገልግሎት ማስታወሻ፣ የጂኦፌንስ እና የክምችት ማንቂያዎች",
+    "search": "በተሽከርካሪ ፈልግ...", "resolve": "እንደተፈታ ምልክት አድርግ", "resolved": "ማንቂያ ተፈትቷል",
+    "runChecks": "አሁን ፍተሻዎችን አሂድ", "checksDone": "ፍተሻዎች ተጠናቅቀዋል",
+    "resolveAll": "ሁሉንም ፍታ", "resolveAllMsg": "ሁሉም ክፍት ማንቂያዎች እንደተፈቱ ምልክት ይደረግባቸዋል። ይቀጥሉ?", "allResolved": "ሁሉም ማንቂያዎች ተፈተዋል",
+    "stat": { "open": "ክፍት ማንቂያዎች", "danger": "ወሳኝ", "documents": "ሰነዶች እና መንጃ ፈቃዶች", "tracking": "የክትትል ማንቂያዎች" },
+    "col": { "type": "ዓይነት", "severity": "ክብደት", "title": "ማንቂያ", "vehicle": "ተሽከርካሪ" }
+  },
+  "fdash": {
+    "subtitle": "የተሽከርካሪ አጠቃላይ እይታ እና ዛሬ ትኩረት የሚፈልጉ ጉዳዮች",
+    "emergencyBanner": "{{count}} የአስቸኳይ ጉዞ ጥያቄ(ዎች) ምደባ እየጠበቁ ነው",
+    "pendingRequests": "የሚመደቡ ጥያቄዎች", "activeTrips": "ዛሬ ንቁ ጉዞዎች", "docsExpiring": "የሚያበቁ ሰነዶች", "fuelFlags": "የነዳጅ ጥርጣሬዎች",
+    "serviceOverdue": "ጊዜው ያለፈባቸው አገልግሎቶች", "serviceDueSoon": "በቅርቡ የሚደርሱ አገልግሎቶች",
+    "costsTitle": "የነዳጅ እና የጥገና ወጪ (ያለፉት 12 ወራት)", "fuel": "ነዳጅ", "maintenance": "ጥገና",
+    "pendingTitle": "እርስዎን የሚጠብቁ የጉዞ ጥያቄዎች", "noPending": "የሚጠብቅ ጥያቄ የለም።", "passengers": "{{count}} ተሳፋሪ(ዎች)",
+    "attentionTitle": "ትኩረት ይፈልጋል", "alertsTitle": "የቅርብ ጊዜ ማንቂያዎች", "noAlerts": "ክፍት ማንቂያ የለም።"
+  }
+}
