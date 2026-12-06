@@ -1,0 +1,75 @@
+{
+  "trip": {
+    "subtitle": "Vehicle requests and where each one stands",
+    "subtitleHead": "Your requests and the requests from the departments you head",
+    "search": "Search request number, destination or requester...",
+    "new": "Request vehicle", "newSubtitle": "Fill in the trip details. The request goes to your department head first.",
+    "edit": "Edit request", "submit": "Submit request", "submitted": "Request {{no}} submitted",
+    "stat": { "total": "All requests", "pendingStaff": "Waiting for dispatch", "pendingHead": "Waiting for approval", "active": "Active today", "completed": "Completed", "emergency": "Emergency" },
+    "col": { "request": "Request", "destination": "Destination", "dates": "Dates", "pax": "Passengers", "requester": "Requester", "vehicle": "Vehicle and driver" },
+    "f": {
+      "destination": "Destination", "origin": "Departure from", "type": "Trip type", "tripDate": "Departure date", "returnDate": "Return date",
+      "departure": "Departure time", "returnTime": "Return time", "pax": "Number of passengers", "km": "Estimated distance, round trip (km)",
+      "kmHint": "Optional. Used to estimate the saving when requests are pooled.", "purpose": "Purpose of the trip",
+      "names": "Passenger names", "namesHint": "Optional. Separate names with commas.",
+      "priorityHint": "Emergency requests skip department approval and go straight to the Fleet Manager."
+    },
+    "approve": "Approve", "approveTitle": "Approve request", "approveMsg": "Approve {{no}} and send it to the Fleet Manager?", "approved": "Request approved",
+    "reject": "Reject", "rejectTitle": "Reject request", "rejected": "Request rejected",
+    "cancel": "Cancel request", "cancelTitle": "Cancel request", "cancelNote": "Reason (optional)", "cancelled": "Request cancelled",
+    "assign": "Assign vehicle", "assigned": "Vehicle and driver assigned",
+    "unassign": "Remove assignment", "unassignMsg": "The vehicle and driver will be released and the request goes back to the dispatch queue.", "unassigned": "Assignment removed",
+    "emergencyBanner": "Emergency request: department approval was skipped. Dispatch it right away.",
+    "section": { "details": "Request details", "timeline": "Status timeline", "assignment": "Vehicle and driver", "pooled": "Merged requests" },
+    "d": { "passengers": "Passengers", "reason": "Reason" },
+    "vehicle": "Vehicle", "driver": "Driver", "openTrip": "Trip", "noAssignment": "No vehicle assigned yet.",
+    "pooledNote": "These requests were merged so that they share one vehicle.",
+    "tl": {
+      "submitted": "Request submitted", "headApproved": "Approved by the department head", "headRejected": "Rejected by the department head",
+      "assigned": "Vehicle and driver assigned", "fmRejected": "Rejected by the Fleet Manager", "reassign": "Assignment removed, waiting for a new vehicle",
+      "pooled": "Merged with another request", "system": "System",
+      "awaitingHead": "Waiting for the department head", "awaitingFleet": "Waiting for the Fleet Manager",
+      "awaitingTrip": "Waiting for the trip to start", "inProgress": "Trip in progress", "completed": "Trip completed", "cancelled": "Request cancelled"
+    },
+    "dispatch": {
+      "title": "Dispatch {{no}}", "button": "Dispatch", "vehicles": "Available vehicles", "drivers": "Available drivers",
+      "seats": "{{count}} seats", "noVehicles": "No available vehicle with at least {{count}} seats on these dates.",
+      "noDrivers": "No driver is available on these dates (leave, another trip or expired license).",
+      "comment": "Note for the requester (optional)", "assign": "Assign and create gate pass", "rejectInstead": "Reject this request",
+      "notPending": "This request is no longer waiting for dispatch."
+    },
+    "dispatchPage": {
+      "subtitle": "Assign a vehicle and a driver to approved requests. Emergency requests come first.",
+      "poolingHint": "{{count}} pooling suggestion(s): requests that could share one vehicle. Review them before dispatching.",
+      "empty": "No requests are waiting for dispatch."
+    },
+    "tripsPage": { "subtitle": "All trips with their vehicle, driver and gate pass", "search": "Search request, destination, plate or driver...", "gate": "Gate pass" },
+    "td": {
+      "progress": "Trip progress", "startTime": "Started", "endTime": "Finished", "odoStart": "Start odometer", "odoEnd": "End odometer", "distance": "Distance",
+      "inspections": "Inspections", "noInspections": "No inspection has been submitted for this trip.", "problems": "Problems", "critical": "Critical failure",
+      "perDiem": "Per diem", "days": "Days", "rate": "Rate per day",
+      "routeHistory": "Route history", "viewRequest": "View request",
+      "start": "Start trip", "startTitle": "Start trip", "startOdometer": "Current odometer (km)", "started": "Trip started",
+      "complete": "Finish trip", "completeTitle": "Finish trip", "endOdometer": "End odometer (km)", "passengersActual": "Passengers carried", "completedMsg": "Trip completed",
+      "needPre": "Complete the pre-trip inspection before you start this trip.", "doPre": "Pre-trip inspection"
+    }
+  },
+  "pool": {
+    "subtitle": "Requests with the same destination and overlapping dates can share one vehicle",
+    "help": "The system compares waiting requests with the same destination and overlapping dates. Accept a suggestion to merge two requests into one trip. The second request is closed and its passengers are added to the first one.",
+    "empty": "No pooling suggestions", "emptyHint": "Suggestions appear when two waiting requests go to the same destination on overlapping dates.",
+    "destination": "Both go to {{destination}}", "overlap": "Overlapping dates: {{from}} to {{to}}",
+    "saving": "Estimated saving", "noKm": "Add the estimated km to the requests to see the saving.",
+    "passengers": "{{count}} passenger(s)", "total": "{{count}} passengers in total", "km": "about {{km}} km saved",
+    "note": "The saving is the cost of one avoided trip, based on the average fuel cost per kilometer of the last 90 days.",
+    "accept": "Merge into one trip", "acceptTitle": "Merge requests",
+    "acceptMsg": "Merge {{b}} into {{a}}? Both requesters are notified and {{b}} is closed.", "accepted": "Requests merged",
+    "ignore": "Ignore", "restore": "Show again", "showIgnored": "Show ignored ({{count}})", "hideIgnored": "Hide ignored"
+  },
+  "gp": {
+    "title": "Digital gate pass", "validFrom": "Valid from", "validUntil": "Valid until", "exit": "Left the gate", "entry": "Returned",
+    "scanHint": "The security gate scans this QR code when the vehicle leaves and when it returns.",
+    "inactive": "This pass can no longer be used.",
+    "print": "Print", "revoke": "Revoke pass", "revokeMsg": "The gate will refuse this pass. Continue?", "revoked": "Gate pass revoked"
+  }
+}

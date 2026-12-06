@@ -1,0 +1,28 @@
+{
+  "track": {
+    "subtitle": "Live vehicle positions (simulation), route history and playback",
+    "mode": { "live": "Live", "history": "History" },
+    "stat": { "inUse": "Vehicles on the road", "speeding": "Speeding events today", "alerts": "Tracking alerts", "limit": "Speed limit" },
+    "layers": "Map layers", "routes": "Routes", "zones": "Zones", "vehicles": "Vehicles",
+    "speed": "Speed", "ago": "updated {{count}} s ago", "noSignal": "No recent signal",
+    "routeHistory": "Route history", "simulate": "Simulate deviation", "simulated": "A deviation was simulated. Check the alerts in a few seconds.",
+    "noPositions": "No vehicle has reported a position yet. Positions appear when a vehicle is on a trip.",
+    "pickVehicle": "Choose a vehicle first", "start": "Start", "end": "End",
+    "history": {
+      "title": "Route history", "tripMode": "Showing the route of the selected trip.", "range": "Time range",
+      "lastHours": "Last {{hours}} hour(s)", "load": "Load route", "empty": "No positions found", "emptyHint": "Try a longer time range.",
+      "points": "Positions", "distance": "Distance", "maxSpeed": "Top speed", "avgSpeed": "Average speed", "speeding": "Speeding events"
+    }
+  },
+  "geo": {
+    "subtitle": "Allowed zones and working hours. Alerts are raised when a vehicle leaves its zone or moves outside the hours.",
+    "search": "Search by name or vehicle...", "add": "New zone", "edit": "Edit zone", "saved": "Zone saved", "toggled": "Zone updated",
+    "name": "Zone name", "vehicle": "Vehicle", "allVehicles": "All vehicles", "vehicleHint": "Leave on All vehicles to apply the zone to the whole fleet.",
+    "start": "Allowed from", "end": "Allowed until", "hoursHint": "Optional. Example: 05:00 to 21:00. Movement outside these hours raises an alert.",
+    "instruction": "Click on the map to add the corners of the zone ({{count}} so far, at least 3 needed).",
+    "undo": "Undo", "clear": "Clear", "active": "Zone is active",
+    "needThree": "Add at least 3 points to draw a zone.", "needArea": "Draw a zone or set allowed hours.", "needBoth": "Set both the start and the end time.",
+    "area": "Area", "points": "{{count}} points", "hoursOnly": "Hours only", "hours": "Allowed hours",
+    "activate": "Activate", "deactivate": "Deactivate", "overview": "All zones"
+  }
+}

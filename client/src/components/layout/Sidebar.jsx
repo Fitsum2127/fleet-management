@@ -43,21 +43,25 @@ export default function Sidebar({ collapsed, mobileOpen, onClose }) {
                 </>
               )}
               <div className="space-y-1">
-                {g.items.map(({ key, path, icon: Icon }) => (
-                  <NavLink
-                    key={`${key}-${path}`}
-                    to={path}
-                    title={t(`menu.${key}`)}
-                    className={({ isActive }) =>
-                      `flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition ${
-                        isActive ? 'bg-white/20 text-white' : 'text-white/75 hover:bg-white/10 hover:text-white'
-                      } ${collapsed ? 'lg:justify-center' : ''}`
-                    }
-                  >
-                    <Icon className="h-5 w-5 shrink-0" />
-                    <span className={`truncate ${collapsed ? 'lg:hidden' : ''}`}>{t(`menu.${key}`)}</span>
-                  </NavLink>
-                ))}
+                {g.items.map(({ key, path, icon: Icon }) => {
+                  const end = allowed.some((o) => o.path !== path && o.path.startsWith(`${path}/`));
+                  return (
+                    <NavLink
+                      key={`${key}-${path}`}
+                      to={path}
+                      end={end}
+                      title={t(`menu.${key}`)}
+                      className={({ isActive }) =>
+                        `flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition ${
+                          isActive ? 'bg-white/20 text-white' : 'text-white/75 hover:bg-white/10 hover:text-white'
+                        } ${collapsed ? 'lg:justify-center' : ''}`
+                      }
+                    >
+                      <Icon className="h-5 w-5 shrink-0" />
+                      <span className={`truncate ${collapsed ? 'lg:hidden' : ''}`}>{t(`menu.${key}`)}</span>
+                    </NavLink>
+                  );
+                })}
               </div>
             </div>
           ))}
