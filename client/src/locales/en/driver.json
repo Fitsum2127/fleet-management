@@ -1,0 +1,108 @@
+{
+  "menu": { "myScore": "My Safety Score", "reportIncident": "Report Accident", "driverProfile": "Driver Profile" },
+  "drvdash": {
+    "myTrips": "My trips", "noTrips": "You have no trip assigned right now.",
+    "openTrip": "Open trip", "finishTrip": "Open trip and finish it", "preTrip": "Pre-trip inspection", "preTripDone": "Pre-trip inspection done",
+    "quick": "Quick actions",
+    "licenseExpired": "Your driving license has expired. You cannot be assigned to trips until it is renewed.",
+    "licenseExpiring": "Your driving license expires in {{days}} day(s). Please renew it.",
+    "score": "Safety score", "rank": "Rank {{rank}} of {{total}}", "noScore": "Not available yet",
+    "tripsMonth": "Trips this month", "kmMonth": "Kilometers this month", "vouchers": "Fuel vouchers ready",
+    "pendingLeaves": "Leave requests waiting", "unpaidFines": "Unpaid fines", "perDiem": "Per diem not yet paid",
+    "noProfile": "No driver profile is linked to your account. Please contact the Fleet Manager."
+  },
+  "mytrips": { "subtitle": "Trips assigned to you, with their inspections and gate pass", "pre": "Pre-trip done", "post": "Post-trip done" },
+  "insp": {
+    "subtitle": {
+      "pre_trip": "Check the vehicle before you leave. A critical failure blocks the vehicle automatically.",
+      "post_trip": "Check the vehicle when you return and report any new problem."
+    },
+    "trip": "Trip", "noTrip": "No trip (use my assigned vehicle)", "vehicle": "Vehicle", "odometer": "Odometer (km)", "notes": "General notes (optional)",
+    "noVehicle": "No vehicle is available for this inspection. Choose a trip, or ask the Fleet Manager to assign you a vehicle.",
+    "noEligible": {
+      "pre_trip": "You have no trip waiting for a pre-trip inspection. You can still inspect your assigned vehicle.",
+      "post_trip": "You have no recent trip waiting for a post-trip inspection. You can still inspect your assigned vehicle."
+    },
+    "checklist": "Checklist", "markAllOk": "Mark everything OK", "ok": "OK", "problem": "Problem", "badgeCritical": "Critical",
+    "describe": "Describe the problem", "noteRequired": "Please describe the problem", "addPhoto": "Add photo", "fixErrors": "Please fix the highlighted fields",
+    "criticalWarning": "Critical failure: {{items}}. Submitting will put this vehicle under maintenance, cancel its pending assignments and notify the Fleet Manager and the mechanic.",
+    "submit": "Submit inspection",
+    "confirmCriticalTitle": "Block this vehicle?", "confirmCriticalMsg": "{{items}} failed. The vehicle will become Under Maintenance and cannot be used until it is repaired.", "submitAnyway": "Submit and block vehicle",
+    "doneTitle": "Inspection submitted", "doneOk": "Everything is in order. Drive safely.", "doneProblems": "{{count}} problem(s) were reported to the Fleet Manager.",
+    "blockedTitle": "Vehicle blocked", "blockedText": "{{items}} failed. The vehicle is now under maintenance and its pending assignments were cancelled.",
+    "workOrderOpened": "A work order was opened for the mechanic.", "backToTrip": "Back to trip",
+    "listSubtitle": "Pre-trip and post-trip inspection history", "search": "Search vehicle or driver...",
+    "problems": "Problems", "colCritical": "Critical failure", "criticalOnly": "Critical failures only",
+    "detail": {
+      "title": "Inspection #{{id}}", "openTrip": "Open trip", "item": "Item", "result": "Result", "photo": "Photo",
+      "results": "Checklist results", "criticalBanner": "This inspection found a critical failure. The vehicle was sent to maintenance."
+    }
+  },
+  "odo": {
+    "subtitle": "Odometer readings recorded from your trips, fuel fill-ups and inspections",
+    "allSources": "All sources", "hint": "Readings are recorded automatically when you start a trip, fill fuel or submit an inspection.",
+    "stat": { "latest": "Latest reading", "readings": "Readings recorded", "month": "Distance this month" },
+    "col": { "date": "Date", "vehicle": "Vehicle", "source": "Source", "reading": "Odometer", "ref": "Details" },
+    "src": { "trip_start": "Trip start", "trip_end": "Trip end", "fuel": "Fuel fill-up", "pre_trip": "Pre-trip inspection", "post_trip": "Post-trip inspection" }
+  },
+  "fuelPage": {
+    "subtitle": "Record every fuel fill-up with the receipt. Odometer and cost are checked automatically.",
+    "add": "Add fuel log", "search": "Search station or vehicle...", "flaggedOnly": "Flagged only", "flaggedBadge": "Flagged",
+    "receipt": "Receipt", "copied": "Voucher code copied", "expires": "expires {{date}}",
+    "flaggedInfo": "This fill-up looks unusual and was sent to the Fleet Manager for review.",
+    "vouchersTitle": "Fuel vouchers you can use",
+    "stat": { "fills": "Fill-ups this month", "liters": "Liters this month", "cost": "Fuel cost this month", "efficiency": "Average efficiency" },
+    "f": {
+      "vehicle": "Vehicle", "date": "Date and time", "liters": "Liters", "price": "Price per liter (ETB)", "odometer": "Odometer (km)",
+      "station": "Fuel station", "voucher": "Fuel voucher (optional)", "voucherHint": "Choose an approved voucher if you are paying with one.", "receipt": "Receipt photo"
+    },
+    "col": { "date": "Date", "vehicle": "Vehicle", "station": "Station", "liters": "Liters", "price": "Price/L", "total": "Total", "odometer": "Odometer", "efficiency": "km/L", "flag": "Review", "receipt": "Receipt" }
+  },
+  "breakdown": {
+    "subtitle": "Report a breakdown with a photo. The vehicle goes to maintenance and the mechanic is notified.",
+    "add": "Report breakdown", "empty": "You have not reported any breakdown.",
+    "reported": "Breakdown reported ({{no}}). The vehicle is now under maintenance.",
+    "col": { "order": "Work order", "reported": "Reported", "completed": "Completed", "photo": "Photo" },
+    "f": {
+      "vehicle": "Vehicle", "vehicleHint": "Your assigned vehicle or the vehicle of your current trip.", "odometer": "Odometer (km)",
+      "title": "What happened?", "description": "Details", "photo": "Photo of the problem"
+    }
+  },
+  "incPage": {
+    "subtitle": "Report an accident with photos. The Fleet Manager is notified right away.",
+    "add": "Report accident", "search": "Search plate, location or report number...", "empty": "You have not reported any accident.",
+    "reported": "Accident reported to the Fleet Manager.",
+    "col": { "date": "Date and place", "severity": "Severity", "police": "Police report", "photos": "Photos" },
+    "f": {
+      "vehicle": "Vehicle", "date": "Date and time", "location": "Location", "police": "Police report number", "severity": "Severity",
+      "description": "What happened?", "photos": "Photos", "photosHint": "Up to 5 photos."
+    }
+  },
+  "leavePage": {
+    "subtitle": "Request leave and follow its approval", "subtitleStaff": "Review the leave requests of drivers",
+    "search": "Search driver...", "add": "Request leave", "note": "Note", "reviewedBy": "Reviewed by",
+    "approve": "Approve", "approveTitle": "Approve leave", "approveMsg": "The driver will be unavailable for dispatch on these dates. Continue?", "approved": "Leave approved",
+    "reject": "Reject", "rejectTitle": "Reject leave", "rejected": "Leave rejected",
+    "endBeforeStart": "The end date cannot be before the start date"
+  },
+  "myscore": {
+    "subtitle": "Calculated from the last {{days}} days of driving",
+    "outOf": "out of 100", "rank": "Rank {{rank}} of {{total}} drivers", "window": "Based on the last {{days}} days",
+    "penaltyTitle": "What affects your score",
+    "penalty": {
+      "speeding": "Speeding", "accidents": "Accidents", "feedback": "Passenger ratings", "fines": "Traffic fines", "inspection": "Pre-trip inspections"
+    },
+    "info": {
+      "speeding": "{{count}} reading(s) above the speed limit",
+      "accidents": "{{minor}} minor, {{moderate}} moderate, {{severe}} severe",
+      "feedback": "Average {{rating}} / 5 from {{count}} review(s)", "noRatings": "No passenger ratings yet",
+      "fines": "{{count}} traffic fine(s)", "inspection": "{{done}} of {{trips}} trip(s) had a pre-trip inspection"
+    },
+    "historyTitle": "Score history", "noHistory": "The history appears after the first monthly update.",
+    "feedbackTitle": "Passenger feedback", "noFeedback": "No passenger has rated your driving yet.", "reviews": "{{count}} review(s)",
+    "tipsTitle": "How to improve your score",
+    "tip1": "Stay under the speed limit on every road.", "tip2": "Complete the pre-trip inspection before every trip.",
+    "tip3": "Keep the vehicle clean and arrive on time.", "tip4": "Park legally and avoid traffic fines."
+  },
+  "drvprofile": { "editAccount": "Edit my details" }
+}

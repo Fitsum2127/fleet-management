@@ -4,7 +4,7 @@ import TripRequestForm from '../pages/trips/TripRequestForm.jsx';
 import TripRequestDetails from '../pages/trips/TripRequestDetails.jsx';
 import TripDispatch from '../pages/trips/TripDispatch.jsx';
 import TripPooling from '../pages/trips/TripPooling.jsx';
-import Trips from '../pages/trips/Trips.jsx';
+import TripsEntry from '../pages/trips/TripsEntry.jsx';
 import TripDetails from '../pages/trips/TripDetails.jsx';
 
 const STAFF = ['system_admin', 'fleet_manager'];
@@ -18,7 +18,7 @@ export const routes = [
   { path: 'trip-requests/:id/edit', roles: ['department_head', 'system_admin'], element: <TripRequestForm /> },
   { path: 'dispatch', roles: STAFF, element: <TripDispatch /> },
   { path: 'pooling', roles: STAFF, element: <TripPooling /> },
-  { path: 'trips', roles: STAFF, element: <Trips /> },
+  { path: 'trips', roles: [...STAFF, 'driver'], element: <TripsEntry /> },
   { path: 'trips/:id', roles: [...STAFF, 'driver'], element: <TripDetails /> },
 ];
 
