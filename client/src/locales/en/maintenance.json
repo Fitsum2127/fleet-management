@@ -1,0 +1,98 @@
+{
+  "status": { "not_required": "Not required" },
+  "mdash": {
+    "stat": { "open": "Open work orders", "waiting": "Waiting for parts", "lowStock": "Low-stock parts", "overdue": "Services overdue" },
+    "quick": "Quick actions", "myRequests": "You have {{count}} part request(s) in progress",
+    "queueTitle": "Work order queue", "noQueue": "No open work orders. Good job!",
+    "statusTitle": "Work orders by status",
+    "underTitle": "Vehicles in the garage", "noUnder": "No vehicle is under maintenance.",
+    "lowTitle": "Low-stock parts", "noLow": "All parts are well stocked.", "left": "{{quantity}} left (min {{min}})",
+    "serviceTitle": "Services due", "noService": "No service is due.",
+    "kmLeft": "{{km}} km left", "kmOver": "{{km}} km overdue", "daysLeft": "{{days}} d left", "daysOver": "{{days}} d overdue"
+  },
+  "maint": {
+    "subtitle": "Work orders for repairs, breakdowns and scheduled services",
+    "search": "Search order number, title, plate or mechanic...",
+    "add": "New work order", "addSubtitle": "Open a work order. The vehicle goes to maintenance until the order is completed.",
+    "create": "Create work order", "created": "Work order {{no}} created",
+    "stat": { "open": "Open orders", "waitingParts": "Waiting for parts", "pendingFinance": "Waiting for Finance", "serviceOverdue": "Services overdue" },
+    "col": { "order": "Work order", "vehicle": "Vehicle", "type": "Type", "priority": "Priority", "mechanic": "Mechanic", "opened": "Opened", "total": "Total cost", "finance": "Finance" },
+    "toGarage": "Move to garage", "toWaiting": "Waiting for parts", "statusChanged": "Status updated",
+    "cancel": "Cancel order", "cancelTitle": "Cancel work order", "cancelMsg": "The order is cancelled and the vehicle is released if no other order is open. Continue?",
+    "complete": "Complete", "completeTitle": "Complete work order", "completed": "Work order completed. The vehicle is available again.",
+    "editTitle": "Edit work order",
+    "f": {
+      "vehicle": "Vehicle", "type": "Order type", "priority": "Priority", "title": "What needs to be done?", "description": "Details",
+      "odometer": "Odometer (km)", "photo": "Photo", "labor": "Labor cost (ETB)", "vendor": "External garage", "external": "Repaired at an external garage",
+      "externalCost": "External cost (ETB)", "externalHint": "External costs need Finance approval before the order can be completed.",
+      "part": "Spare part", "quantity": "Quantity", "amount": "Quoted amount (ETB)", "details": "Details", "warrantyStart": "Warranty start", "warrantyEnd": "Warranty end"
+    },
+    "section": { "details": "Order details", "costs": "Costs", "parts": "Spare parts used", "quotes": "Garage quotes" },
+    "d": { "reporter": "Reported by", "mechanic": "Mechanic", "vendor": "External garage", "opened": "Opened", "completedAt": "Completed" },
+    "cost": { "labor": "Labor", "parts": "Spare parts", "external": "External garage", "total": "Total", "finance": "Finance approval" },
+    "financeWaiting": "The external cost of {{amount}} is waiting for Finance approval. The order cannot be completed before it is approved.",
+    "finApprove": "Approve cost", "finApproveTitle": "Approve external cost", "finApproveMsg": "Approve the external cost of {{amount}}?", "finApproved": "External cost approved",
+    "finReject": "Reject cost", "finRejectTitle": "Reject external cost", "finRejected": "External cost rejected",
+    "addPart": "Add part", "partAdded": "Part added and stock updated", "noParts": "No spare part was used yet.", "lineTotal": "Total",
+    "removePartTitle": "Remove part", "removePartMsg": "The part goes back into stock. Continue?", "partRemoved": "Part removed and returned to stock",
+    "addQuote": "Add quote", "quoteAdded": "Quote added", "noQuotes": "No garage quote yet. Add quotes to compare prices.", "warranty": "Warranty", "lowest": "Lowest",
+    "approveQuote": "Approve quote", "approveQuoteTitle": "Approve this quote", "approveQuoteMsg": "The quote becomes the external cost of this order and goes to Finance for approval.", "quoteApproved": "Quote approved",
+    "deleteQuoteTitle": "Delete quote", "deleteQuoteMsg": "This quote will be removed.", "quoteDeleted": "Quote deleted",
+    "warrantyOrder": "The warranty cannot end before it starts"
+  },
+  "repair": {
+    "subtitle": "Completed repairs and what they cost",
+    "empty": "No completed repair found.",
+    "limited": "Totals use the first {{max}} of {{total}} repairs.",
+    "stat": { "count": "Repairs", "total": "Total cost", "average": "Average cost" },
+    "col": { "completed": "Completed", "labor": "Labor", "parts": "Parts", "external": "External" }
+  },
+  "sched": {
+    "subtitle": "Service intervals by kilometers and by time. Reminders are sent when a service is due.",
+    "search": "Search vehicle or service...", "add": "New service schedule", "edit": "Edit service schedule",
+    "createWo": "Create work order", "daysShort": "{{days}} d",
+    "intervalHint": "Fill in the kilometer interval, the day interval, or both.",
+    "stat": { "overdue": "Overdue", "dueSoon": "Due soon" },
+    "col": { "vehicle": "Vehicle", "service": "Service", "interval": "Every", "last": "Last service", "remaining": "Remaining", "state": "Status" },
+    "f": { "service": "Service name", "intervalKm": "Interval (km)", "intervalDays": "Interval (days)", "lastKm": "Odometer at last service (km)", "lastDate": "Date of last service", "active": "Schedule is active" }
+  },
+  "tire": {
+    "subtitle": "Tire registry, mounting history, rotation and replacement alerts",
+    "search": "Search serial, brand or plate...", "add": "Add tire", "edit": "Edit tire",
+    "stat": { "total": "Tires", "mounted": "Mounted", "rotation": "Rotation due", "replace": "Replace recommended" },
+    "col": { "serial": "Tire", "mounted": "Mounted on", "km": "Total km", "sinceRotation": "Since rotation", "tread": "Tread", "alerts": "Alerts", "action": "Action", "user": "By" },
+    "alert": { "rotation": "Rotation due", "replace": "Replace", "soon": "Replace soon" },
+    "f": { "serial": "Serial number", "brand": "Brand", "size": "Size", "purchaseDate": "Purchase date", "cost": "Cost (ETB)", "tread": "Tread depth (mm)", "km": "Kilometers already traveled", "kmHint": "Only for tires that were used before." },
+    "vehicle": "Vehicle", "position": "Position", "newPosition": "New position", "odometer": "Vehicle odometer (km)", "odometerHint": "Leave empty to use the current vehicle odometer.",
+    "condition": "Condition", "cond": { "good": "Good, back to stock", "worn": "Worn out" },
+    "mount": "Mount", "mountTitle": "Mount tire", "mounted": "Tire mounted",
+    "unmount": "Unmount", "unmountTitle": "Unmount tire", "unmounted": "Tire unmounted",
+    "rotate": "Rotate", "rotateTitle": "Rotate tire", "rotated": "Tire rotated",
+    "setStatus": "Change status", "statusTitle": "Change tire status", "statusChanged": "Tire status updated",
+    "d": { "title": "Tire details", "vehicle": "Vehicle", "mountedOdo": "Odometer when mounted", "totalKm": "Total distance", "sinceRotation": "Since last rotation" },
+    "history": "Mount and rotation history", "noHistory": "No history yet.",
+    "action": { "mount": "Mounted", "unmount": "Unmounted", "rotate": "Rotated" }
+  },
+  "battery": {
+    "subtitle": "Battery registry, installation, replacement reminders and warranty",
+    "search": "Search serial, brand or plate...", "add": "Add battery", "edit": "Edit battery",
+    "stat": { "total": "Batteries", "installed": "Installed", "replaceDue": "Replacement due", "warranty": "Warranty expiring" },
+    "col": { "serial": "Battery", "vehicle": "Vehicle", "installed": "Installed", "replace": "Replace in", "warranty": "Warranty", "state": "Replacement" },
+    "daysLeft": "{{days}} days", "overdueDays": "{{days}} days overdue", "warrantyExpiring": "Warranty expiring",
+    "f": { "serial": "Serial number", "brand": "Brand", "purchaseDate": "Purchase date", "warrantyEnd": "Warranty end", "months": "Replace after (months)", "cost": "Cost (ETB)" },
+    "install": "Install", "installTitle": "Install battery", "installDate": "Installation date", "installedMsg": "Battery installed",
+    "remove": "Remove", "removeTitle": "Remove battery", "removeStatus": "What happens to the battery?", "removedMsg": "Battery removed"
+  },
+  "vendor": {
+    "subtitle": "External garages and suppliers, their jobs and their spending",
+    "search": "Search name, contact or specialization...", "add": "Add vendor", "edit": "Edit vendor",
+    "col": { "name": "Garage", "contact": "Contact", "jobs": "Jobs", "spent": "Total spent" },
+    "f": { "name": "Garage name", "contact": "Contact person", "specialization": "Specialization", "address": "Address", "active": "Vendor is active" },
+    "d": { "info": "Vendor information", "jobs": "Latest jobs", "quotes": "Latest quotes", "noJobs": "No job yet.", "noQuotes": "No quote yet." }
+  },
+  "warr": {
+    "subtitle": "Repair warranties from approved garage quotes",
+    "empty": "No repair warranty recorded.", "active": "Active",
+    "col": { "vendor": "Garage", "order": "Work order", "vehicle": "Vehicle", "amount": "Repair cost", "start": "Warranty start", "end": "Warranty end" }
+  }
+}

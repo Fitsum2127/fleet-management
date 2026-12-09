@@ -1,0 +1,98 @@
+{
+  "status": { "not_required": "አያስፈልግም" },
+  "mdash": {
+    "stat": { "open": "ክፍት የሥራ ትዕዛዞች", "waiting": "መለዋወጫ በመጠበቅ ላይ", "lowStock": "ዝቅተኛ ክምችት ያላቸው መለዋወጫዎች", "overdue": "ጊዜው ያለፈባቸው አገልግሎቶች" },
+    "quick": "ፈጣን ተግባራት", "myRequests": "በሂደት ላይ ያሉ {{count}} የመለዋወጫ ጥያቄ(ዎች) አለዎት",
+    "queueTitle": "የሥራ ትዕዛዝ ወረፋ", "noQueue": "ክፍት የሥራ ትዕዛዝ የለም። ጥሩ ሥራ!",
+    "statusTitle": "የሥራ ትዕዛዞች በሁኔታ",
+    "underTitle": "በጋራዥ ውስጥ ያሉ ተሽከርካሪዎች", "noUnder": "በጥገና ላይ ያለ ተሽከርካሪ የለም።",
+    "lowTitle": "ዝቅተኛ ክምችት ያላቸው መለዋወጫዎች", "noLow": "ሁሉም መለዋወጫዎች በቂ ክምችት አላቸው።", "left": "{{quantity}} ቀርቷል (ዝቅተኛ {{min}})",
+    "serviceTitle": "የሚደርሱ አገልግሎቶች", "noService": "የሚደርስ አገልግሎት የለም።",
+    "kmLeft": "{{km}} ኪ.ሜ ይቀራል", "kmOver": "{{km}} ኪ.ሜ አልፏል", "daysLeft": "{{days}} ቀን ይቀራል", "daysOver": "{{days}} ቀን አልፏል"
+  },
+  "maint": {
+    "subtitle": "ለጥገና፣ ለብልሽት እና ለታቀዱ አገልግሎቶች የሥራ ትዕዛዞች",
+    "search": "የትዕዛዝ ቁጥር፣ ርዕስ፣ ታርጋ ወይም መካኒክ ፈልግ...",
+    "add": "አዲስ የሥራ ትዕዛዝ", "addSubtitle": "የሥራ ትዕዛዝ ይክፈቱ። ትዕዛዙ እስኪጠናቀቅ ድረስ ተሽከርካሪው በጥገና ላይ ይሆናል።",
+    "create": "የሥራ ትዕዛዝ ፍጠር", "created": "የሥራ ትዕዛዝ {{no}} ተፈጥሯል",
+    "stat": { "open": "ክፍት ትዕዛዞች", "waitingParts": "መለዋወጫ በመጠበቅ ላይ", "pendingFinance": "ፋይናንስን በመጠበቅ ላይ", "serviceOverdue": "ጊዜው ያለፈባቸው አገልግሎቶች" },
+    "col": { "order": "የሥራ ትዕዛዝ", "vehicle": "ተሽከርካሪ", "type": "ዓይነት", "priority": "ቅድሚያ", "mechanic": "መካኒክ", "opened": "የተከፈተበት", "total": "ጠቅላላ ወጪ", "finance": "ፋይናንስ" },
+    "toGarage": "ወደ ጋራዥ አዛውር", "toWaiting": "መለዋወጫ በመጠበቅ ላይ", "statusChanged": "ሁኔታ ተዘምኗል",
+    "cancel": "ትዕዛዝ ሰርዝ", "cancelTitle": "የሥራ ትዕዛዝ ሰርዝ", "cancelMsg": "ትዕዛዙ ይሰረዛል፤ ሌላ ክፍት ትዕዛዝ ከሌለ ተሽከርካሪው ይለቀቃል። ይቀጥሉ?",
+    "complete": "ጨርስ", "completeTitle": "የሥራ ትዕዛዝ ጨርስ", "completed": "የሥራ ትዕዛዝ ተጠናቋል። ተሽከርካሪው እንደገና ዝግጁ ነው።",
+    "editTitle": "የሥራ ትዕዛዝ አስተካክል",
+    "f": {
+      "vehicle": "ተሽከርካሪ", "type": "የትዕዛዝ ዓይነት", "priority": "ቅድሚያ", "title": "ምን መሠራት አለበት?", "description": "ዝርዝር",
+      "odometer": "ኦዶሜትር (ኪ.ሜ)", "photo": "ፎቶ", "labor": "የጉልበት ወጪ (ብር)", "vendor": "የውጭ ጋራዥ", "external": "በውጭ ጋራዥ የተጠገነ",
+      "externalCost": "የውጭ ወጪ (ብር)", "externalHint": "ትዕዛዙ ከመጠናቀቁ በፊት የውጭ ወጪዎች የፋይናንስ ማጽደቅ ያስፈልጋቸዋል።",
+      "part": "መለዋወጫ", "quantity": "ብዛት", "amount": "የተጠቀሰ መጠን (ብር)", "details": "ዝርዝር", "warrantyStart": "የዋስትና መጀመሪያ", "warrantyEnd": "የዋስትና መጨረሻ"
+    },
+    "section": { "details": "የትዕዛዝ ዝርዝር", "costs": "ወጪዎች", "parts": "ጥቅም ላይ የዋሉ መለዋወጫዎች", "quotes": "የጋራዥ ዋጋ ጥቆማዎች" },
+    "d": { "reporter": "ያሳወቀው", "mechanic": "መካኒክ", "vendor": "የውጭ ጋራዥ", "opened": "የተከፈተበት", "completedAt": "የተጠናቀቀበት" },
+    "cost": { "labor": "ጉልበት", "parts": "መለዋወጫ", "external": "የውጭ ጋራዥ", "total": "ጠቅላላ", "finance": "የፋይናንስ ማጽደቅ" },
+    "financeWaiting": "የ{{amount}} የውጭ ወጪ የፋይናንስ ማጽደቅ እየጠበቀ ነው። እስኪጸድቅ ድረስ ትዕዛዙ ሊጠናቀቅ አይችልም።",
+    "finApprove": "ወጪ አጽድቅ", "finApproveTitle": "የውጭ ወጪ አጽድቅ", "finApproveMsg": "የ{{amount}} የውጭ ወጪ ይጽደቅ?", "finApproved": "የውጭ ወጪ ጸድቋል",
+    "finReject": "ወጪ ውድቅ አድርግ", "finRejectTitle": "የውጭ ወጪ ውድቅ አድርግ", "finRejected": "የውጭ ወጪ ውድቅ ሆኗል",
+    "addPart": "መለዋወጫ ጨምር", "partAdded": "መለዋወጫ ተጨምሮ ክምችቱ ተዘምኗል", "noParts": "እስካሁን ጥቅም ላይ የዋለ መለዋወጫ የለም።", "lineTotal": "ጠቅላላ",
+    "removePartTitle": "መለዋወጫ አስወግድ", "removePartMsg": "መለዋወጫው ወደ ክምችት ይመለሳል። ይቀጥሉ?", "partRemoved": "መለዋወጫው ተወግዶ ወደ ክምችት ተመልሷል",
+    "addQuote": "የዋጋ ጥቆማ ጨምር", "quoteAdded": "የዋጋ ጥቆማ ተጨምሯል", "noQuotes": "እስካሁን የጋራዥ ዋጋ ጥቆማ የለም። ዋጋዎችን ለማወዳደር ጥቆማዎችን ይጨምሩ።", "warranty": "ዋስትና", "lowest": "ዝቅተኛ",
+    "approveQuote": "ጥቆማ አጽድቅ", "approveQuoteTitle": "ይህን ጥቆማ አጽድቅ", "approveQuoteMsg": "ጥቆማው የዚህ ትዕዛዝ የውጭ ወጪ ይሆናል፤ ለማጽደቅም ወደ ፋይናንስ ይሄዳል።", "quoteApproved": "ጥቆማ ጸድቋል",
+    "deleteQuoteTitle": "ጥቆማ ሰርዝ", "deleteQuoteMsg": "ይህ ጥቆማ ይወገዳል።", "quoteDeleted": "ጥቆማ ተሰርዟል",
+    "warrantyOrder": "ዋስትናው ከመጀመሩ በፊት ሊያበቃ አይችልም"
+  },
+  "repair": {
+    "subtitle": "የተጠናቀቁ ጥገናዎች እና ወጪያቸው",
+    "empty": "የተጠናቀቀ ጥገና አልተገኘም።",
+    "limited": "ጠቅላላዎቹ ከ{{total}} ጥገናዎች የመጀመሪያዎቹን {{max}} ይጠቀማሉ።",
+    "stat": { "count": "ጥገናዎች", "total": "ጠቅላላ ወጪ", "average": "አማካይ ወጪ" },
+    "col": { "completed": "የተጠናቀቀበት", "labor": "ጉልበት", "parts": "መለዋወጫ", "external": "የውጭ" }
+  },
+  "sched": {
+    "subtitle": "በኪሎ ሜትር እና በጊዜ የአገልግሎት ክፍተቶች። አገልግሎት ሲደርስ ማስታወሻ ይላካል።",
+    "search": "ተሽከርካሪ ወይም አገልግሎት ፈልግ...", "add": "አዲስ የአገልግሎት መርሐግብር", "edit": "የአገልግሎት መርሐግብር አስተካክል",
+    "createWo": "የሥራ ትዕዛዝ ፍጠር", "daysShort": "{{days}} ቀን",
+    "intervalHint": "የኪሎ ሜትር ክፍተቱን፣ የቀን ክፍተቱን ወይም ሁለቱንም ይሙሉ።",
+    "stat": { "overdue": "ጊዜው ያለፈባቸው", "dueSoon": "በቅርቡ የሚደርሱ" },
+    "col": { "vehicle": "ተሽከርካሪ", "service": "አገልግሎት", "interval": "በየ", "last": "የመጨረሻ አገልግሎት", "remaining": "የቀረው", "state": "ሁኔታ" },
+    "f": { "service": "የአገልግሎት ስም", "intervalKm": "ክፍተት (ኪ.ሜ)", "intervalDays": "ክፍተት (ቀናት)", "lastKm": "በመጨረሻ አገልግሎት ጊዜ ኦዶሜትር (ኪ.ሜ)", "lastDate": "የመጨረሻ አገልግሎት ቀን", "active": "መርሐግብሩ ንቁ ነው" }
+  },
+  "tire": {
+    "subtitle": "የጎማ መዝገብ፣ የመግጠም ታሪክ፣ የማሽከርከር እና የመተካት ማንቂያዎች",
+    "search": "ሲሪያል፣ አምራች ወይም ታርጋ ፈልግ...", "add": "ጎማ ጨምር", "edit": "ጎማ አስተካክል",
+    "stat": { "total": "ጎማዎች", "mounted": "የተገጠሙ", "rotation": "ማሽከርከር ያለባቸው", "replace": "መተካት የሚመከርባቸው" },
+    "col": { "serial": "ጎማ", "mounted": "የተገጠመበት", "km": "ጠቅላላ ኪ.ሜ", "sinceRotation": "ከማሽከርከር በኋላ", "tread": "ሸካራነት", "alerts": "ማንቂያዎች", "action": "ተግባር", "user": "ያደረገው" },
+    "alert": { "rotation": "ማሽከርከር ያስፈልጋል", "replace": "ይተካ", "soon": "በቅርቡ ይተካ" },
+    "f": { "serial": "የሲሪያል ቁጥር", "brand": "አምራች", "size": "መጠን", "purchaseDate": "የግዢ ቀን", "cost": "ወጪ (ብር)", "tread": "የሸካራነት ጥልቀት (ሚሜ)", "km": "ቀደም ብሎ የተጓዘ ኪሎ ሜትር", "kmHint": "ቀደም ሲል ጥቅም ላይ ለዋሉ ጎማዎች ብቻ።" },
+    "vehicle": "ተሽከርካሪ", "position": "ቦታ", "newPosition": "አዲስ ቦታ", "odometer": "የተሽከርካሪ ኦዶሜትር (ኪ.ሜ)", "odometerHint": "የአሁኑን የተሽከርካሪ ኦዶሜትር ለመጠቀም ባዶ ይተዉት።",
+    "condition": "ሁኔታ", "cond": { "good": "ጥሩ፣ ወደ ክምችት ተመለስ", "worn": "ያለቀ" },
+    "mount": "ግጠም", "mountTitle": "ጎማ ግጠም", "mounted": "ጎማ ተገጥሟል",
+    "unmount": "አውርድ", "unmountTitle": "ጎማ አውርድ", "unmounted": "ጎማ ወርዷል",
+    "rotate": "አሽከርክር", "rotateTitle": "ጎማ አሽከርክር", "rotated": "ጎማ ተሽከርክሯል",
+    "setStatus": "ሁኔታ ቀይር", "statusTitle": "የጎማ ሁኔታ ቀይር", "statusChanged": "የጎማ ሁኔታ ተዘምኗል",
+    "d": { "title": "የጎማ ዝርዝር", "vehicle": "ተሽከርካሪ", "mountedOdo": "ሲገጠም የነበረ ኦዶሜትር", "totalKm": "ጠቅላላ ርቀት", "sinceRotation": "ከመጨረሻው ማሽከርከር በኋላ" },
+    "history": "የመግጠም እና የማሽከርከር ታሪክ", "noHistory": "እስካሁን ታሪክ የለም።",
+    "action": { "mount": "ተገጥሟል", "unmount": "ወርዷል", "rotate": "ተሽከርክሯል" }
+  },
+  "battery": {
+    "subtitle": "የባትሪ መዝገብ፣ መትከል፣ የመተካት ማስታወሻ እና ዋስትና",
+    "search": "ሲሪያል፣ አምራች ወይም ታርጋ ፈልግ...", "add": "ባትሪ ጨምር", "edit": "ባትሪ አስተካክል",
+    "stat": { "total": "ባትሪዎች", "installed": "የተተከሉ", "replaceDue": "መተካት ያለባቸው", "warranty": "ዋስትናቸው የሚያበቃ" },
+    "col": { "serial": "ባትሪ", "vehicle": "ተሽከርካሪ", "installed": "የተተከለበት", "replace": "የሚተካው በ", "warranty": "ዋስትና", "state": "መተካት" },
+    "daysLeft": "{{days}} ቀናት", "overdueDays": "{{days}} ቀናት አልፏል", "warrantyExpiring": "ዋስትና የሚያበቃ",
+    "f": { "serial": "የሲሪያል ቁጥር", "brand": "አምራች", "purchaseDate": "የግዢ ቀን", "warrantyEnd": "የዋስትና መጨረሻ", "months": "ከዚህ በኋላ ይተካ (ወራት)", "cost": "ወጪ (ብር)" },
+    "install": "ትከል", "installTitle": "ባትሪ ትከል", "installDate": "የመትከል ቀን", "installedMsg": "ባትሪ ተተክሏል",
+    "remove": "አስወግድ", "removeTitle": "ባትሪ አስወግድ", "removeStatus": "ባትሪው ምን ይሁን?", "removedMsg": "ባትሪ ተወግዷል"
+  },
+  "vendor": {
+    "subtitle": "የውጭ ጋራዦች እና አቅራቢዎች፣ ሥራዎቻቸው እና ወጪያቸው",
+    "search": "ስም፣ አድራሻ ወይም ልዩ ሙያ ፈልግ...", "add": "አቅራቢ ጨምር", "edit": "አቅራቢ አስተካክል",
+    "col": { "name": "ጋራዥ", "contact": "አድራሻ", "jobs": "ሥራዎች", "spent": "ጠቅላላ ወጪ" },
+    "f": { "name": "የጋራዥ ስም", "contact": "ተጠሪ ሰው", "specialization": "ልዩ ሙያ", "address": "አድራሻ", "active": "አቅራቢው ንቁ ነው" },
+    "d": { "info": "የአቅራቢ መረጃ", "jobs": "የቅርብ ጊዜ ሥራዎች", "quotes": "የቅርብ ጊዜ የዋጋ ጥቆማዎች", "noJobs": "እስካሁን ሥራ የለም።", "noQuotes": "እስካሁን የዋጋ ጥቆማ የለም።" }
+  },
+  "warr": {
+    "subtitle": "ከጸደቁ የጋራዥ ጥቆማዎች የጥገና ዋስትናዎች",
+    "empty": "የተመዘገበ የጥገና ዋስትና የለም።", "active": "ንቁ",
+    "col": { "vendor": "ጋራዥ", "order": "የሥራ ትዕዛዝ", "vehicle": "ተሽከርካሪ", "amount": "የጥገና ወጪ", "start": "የዋስትና መጀመሪያ", "end": "የዋስትና መጨረሻ" }
+  }
+}

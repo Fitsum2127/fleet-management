@@ -1,0 +1,72 @@
+{
+  "stock": {
+    "out": "Out of stock", "low": "Low stock", "ok": "In stock",
+    "inDone": "Stock added", "outDone": "Stock removed",
+    "inSubtitle": "Record parts that arrive in the store. The stock level and the unit cost are updated.",
+    "outSubtitle": "Record parts that leave the store. The stock level goes down and low-stock alerts are raised.",
+    "formIn": "Receive parts", "formOut": "Issue parts", "submitIn": "Add to stock", "submitOut": "Remove from stock",
+    "recentIn": "Recent stock in", "recentOut": "Recent stock out",
+    "noWoHint": "To issue parts for a work order, approve and issue the mechanic's part request. That links the parts to the order.",
+    "f": {
+      "part": "Spare part", "quantity": "Quantity", "unitCost": "Unit cost (ETB)",
+      "unitCostHint": "Optional. The part's unit cost is updated to this price.", "note": "Note",
+      "workOrder": "Work order", "workOrderHint": "Optional. Links the parts to a work order and adds their cost to it."
+    },
+    "col": { "date": "Date", "part": "Part", "type": "Type", "quantity": "Quantity", "unitCost": "Unit cost", "reference": "Reference", "user": "By" },
+    "ref": { "opening": "Opening stock", "manual": "Manual", "work_order": "Work order", "parts_request": "Part request", "purchase_request": "Purchase" },
+    "history": { "subtitle": "Every stock movement with its reason and the person who made it", "search": "Search part or note..." }
+  },
+  "part": {
+    "subtitle": "Spare parts catalog and stock levels",
+    "search": "Search part number, name, category or location...", "add": "Add spare part", "edit": "Edit spare part",
+    "addSubtitle": "Register a new spare part. An opening quantity adds the first stock entry.",
+    "lowOnly": "Low stock only", "outOnly": "Out of stock only",
+    "stockIn": "Stock in", "stockOut": "Stock out", "requestAction": "Request part", "requested": "Part request sent to the storekeeper",
+    "purchaseAction": "Purchase request",
+    "stat": { "total": "Parts in catalog", "value": "Stock value", "low": "Low stock", "out": "Out of stock" },
+    "col": { "partNo": "Part no.", "name": "Name", "category": "Category", "quantity": "In stock", "min": "Minimum", "stock": "Stock level", "unitCost": "Unit cost", "value": "Stock value", "location": "Location" },
+    "f": {
+      "partNo": "Part number", "name": "Part name", "category": "Category", "unit": "Unit", "minLevel": "Minimum level",
+      "unitCost": "Unit cost (ETB)", "location": "Store location", "openingQty": "Opening quantity", "openingHint": "Quantity already in the store."
+    },
+    "d": {
+      "stockLevel": "Stock level", "minimum": "Minimum level: {{min}}", "info": "Part information", "stockValue": "Stock value",
+      "totalUsed": "Used in work orders", "updated": "Last updated", "recent": "Recent stock movements", "viewAll": "Full history", "noMovements": "No stock movement yet."
+    }
+  },
+  "preq": {
+    "subtitle": "Mechanics request parts and the storekeeper approves and issues them",
+    "search": "Search part or mechanic...", "add": "New part request",
+    "stat": { "pending": "Waiting for approval", "purchases": "Open purchases" },
+    "col": { "part": "Part", "quantity": "Requested", "stock": "In stock", "order": "Work order", "requestedBy": "Requested by", "reviewedBy": "Reviewed by" },
+    "f": { "part": "Spare part", "quantity": "Quantity", "workOrder": "Work order", "workOrderHint": "Optional. The issued parts are added to this work order.", "note": "Note" },
+    "approve": "Approve", "approveTitle": "Approve request", "approveMsg": "Approve this part request?", "approved": "Request approved",
+    "reject": "Reject", "rejectTitle": "Reject request", "rejected": "Request rejected",
+    "issue": "Issue parts", "issueTitle": "Issue parts", "issueMsg": "The parts leave the store and are added to the work order. Continue?", "issued": "Parts issued"
+  },
+  "purch": {
+    "subtitle": "Purchase requests for parts and supplies. Finance approves, the storekeeper receives.",
+    "search": "Search item or requester...", "add": "New purchase request", "created": "Purchase request sent to Finance",
+    "stat": { "pending": "Waiting for Finance", "approved": "Approved, to receive", "purchased": "Purchased", "pendingAmount": "Pending amount" },
+    "col": { "item": "Item", "quantity": "Quantity", "cost": "Estimated cost", "requestedBy": "Requested by", "reviewedBy": "Reviewed by" },
+    "f": {
+      "item": "Item name", "part": "Catalog part", "partHint": "Optional. Choose a part so the stock is added when the purchase is received.",
+      "quantity": "Quantity", "cost": "Estimated total cost (ETB)", "costHint": "Optional.", "note": "Note",
+      "actual": "Actual total cost (ETB)", "actualHint": "The real amount paid. It is added to the spare part expenses."
+    },
+    "approve": "Approve", "approveTitle": "Approve purchase", "approveMsg": "Approve this purchase request?", "approved": "Purchase approved",
+    "reject": "Reject", "rejectTitle": "Reject purchase", "rejected": "Purchase rejected",
+    "receive": "Receive", "receiveTitle": "Receive purchase", "received": "Purchase received and stock updated"
+  },
+  "sdash": {
+    "stat": {
+      "parts": "Parts in catalog", "value": "Stock value", "low": "Low stock", "out": "Out of stock",
+      "pendingReq": "Requests waiting", "toIssue": "Approved, ready to issue", "purchases": "Open purchases", "tiresBatteries": "Tires / batteries in stock"
+    },
+    "bannerIssue": "{{count}} approved part request(s) are ready to be issued",
+    "bannerPending": "{{count}} part request(s) are waiting for your approval",
+    "quick": "Quick actions", "lowTitle": "Parts to restock", "noLow": "All parts are well stocked.",
+    "left": "{{quantity}} {{unit}} left (min {{min}})", "requestsTitle": "Part requests by status",
+    "movementsTitle": "Latest stock movements", "noMovements": "No stock movement yet."
+  }
+}
