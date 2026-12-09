@@ -1,0 +1,81 @@
+{
+  "menu": { "entryExit": "Vehicle Entry and Exit" },
+  "fin": {
+    "dash": {
+      "banner": "{{count}} item(s) are waiting for your approval", "allClear": "Nothing is waiting for your approval.",
+      "pending": { "vouchers": "Fuel vouchers", "workOrders": "External repair costs", "purchases": "Spare part purchases", "perDiems": "Driver per diem" },
+      "items": "{{count}} waiting", "monthTitle": "Spending this month", "monthTotal": "Total: {{amount}}",
+      "trendTitle": "Spending, last 12 months", "riskTitle": "Budgets at risk", "noRisk": "No department is close to its budget.",
+      "used": "{{percent}}% of {{amount}}"
+    }
+  },
+  "fuelx": {
+    "subtitle": "Every fuel fill-up with its cost, voucher and receipt", "search": "Search plate, station or driver...",
+    "chartTitle": "Fuel cost, last 12 months", "edit": "Correct fuel log", "flagged": "Flagged", "flaggedOnly": "Flagged only", "receipt": "Receipt",
+    "stat": { "month": "Fuel cost this month", "liters": "Liters this month", "year": "Fuel cost, 12 months", "flags": "Open red flags" },
+    "col": { "date": "Date", "vehicle": "Vehicle", "station": "Station", "liters": "Liters", "price": "Price/L", "total": "Total", "odometer": "Odometer", "efficiency": "km/L", "voucher": "Voucher", "flag": "Review", "receipt": "Receipt" },
+    "f": { "price": "Price per liter (ETB)", "station": "Fuel station", "receipt": "Receipt photo" }
+  },
+  "flag": {
+    "subtitle": "Suspicious fuel fill-ups found automatically. Review each one and mark it as reviewed.", "empty": "No red flags to review.",
+    "review": "Mark as reviewed", "reviewMsg": "Mark this fill-up as reviewed?", "reviewed": "Marked as reviewed",
+    "stat": { "open": "Open red flags", "month": "Fuel cost this month" },
+    "col": { "date": "Date", "vehicle": "Vehicle", "reason": "Reason", "liters": "Liters", "distance": "Km since last fill", "efficiency": "km/L", "reviewedBy": "Reviewed by" }
+  },
+  "flagReason": {
+    "liters_exceed_tank": "Liters above tank capacity", "low_distance": "Too little distance since the last fill",
+    "low_efficiency": "Efficiency far below average", "rapid_refill": "Refilled too soon"
+  },
+  "voucher": {
+    "subtitle": "Digital fuel vouchers. The Fleet Manager issues them, Finance approves them and they are redeemed when fuel is recorded.",
+    "search": "Search code or plate...", "add": "Issue voucher",
+    "stat": { "pending": "Waiting for approval", "pendingAmount": "Pending amount", "approved": "Approved, not used", "redeemed": "Redeemed fuel" },
+    "col": { "code": "Code", "vehicle": "Vehicle", "liters": "Liters", "cost": "Estimated cost", "expiry": "Expires", "issuedBy": "Issued by" },
+    "f": { "liters": "Liters", "department": "Charge to department", "departmentHint": "Optional. The vehicle's department is used by default.", "expiry": "Expiry date", "expiryHint": "Optional. Default: 14 days." },
+    "approve": "Approve", "approveTitle": "Approve voucher", "approveMsg": "Approve voucher {{code}} ({{amount}})?", "approved": "Voucher approved",
+    "reject": "Reject", "rejectTitle": "Reject voucher", "rejectMsg": "Reject voucher {{code}}?", "rejected": "Voucher rejected"
+  },
+  "quota": {
+    "subtitle": "Monthly fuel quota of each department. Vouchers are blocked when the quota is used up.",
+    "add": "Set quota", "edit": "Edit quota",
+    "col": { "month": "Month", "quota": "Quota", "used": "Used", "remaining": "Remaining", "usage": "Usage" },
+    "f": { "month": "Month", "liters": "Quota (liters)", "hint": "Setting a month that already exists replaces its quota." }
+  },
+  "repairx": {
+    "subtitle": "Repair and maintenance costs. Approve the external garage costs here.",
+    "stat": { "pending": "Waiting for approval", "open": "Open work orders", "month": "Repair cost this month", "warranty": "Warranties expiring" },
+    "col": { "vendor": "Garage" }
+  },
+  "pdiem": {
+    "subtitle": "Driver per diem for trips with an overnight stay or field work",
+    "subtitleDriver": "Your per diem payments", "search": "Search driver or destination...",
+    "add": "Add per diem", "edit": "Edit per diem",
+    "tab": { "list": "Per diem", "rates": "Rates by destination" },
+    "stat": { "pending": "Waiting for approval", "pendingAmount": "Pending amount", "toPay": "Approved, to pay", "paid": "Paid" },
+    "col": { "driver": "Driver", "destination": "Destination", "days": "Days", "rate": "Rate/day", "amount": "Amount", "approvedBy": "Approved by" },
+    "f": { "destination": "Destination", "days": "Days", "rate": "Rate per day (ETB)", "rateHint": "Optional. Leave empty to use the rate of the destination." },
+    "approve": "Approve", "approveTitle": "Approve per diem", "approveMsg": "Approve {{amount}} for {{driver}}?", "approved": "Per diem approved",
+    "reject": "Reject", "rejectTitle": "Reject per diem", "rejected": "Per diem rejected",
+    "pay": "Mark as paid", "payTitle": "Mark as paid", "payMsg": "Mark {{amount}} for {{driver}} as paid?", "paid": "Per diem paid",
+    "rates": {
+      "title": "Per diem rates", "add": "Add rate", "edit": "Edit rate", "perDay": "Rate per day (ETB)",
+      "hint": "Destinations without a rate use the default rate of {{rate}} per day.", "empty": "No destination rate yet.",
+      "deleteMsg": "This destination will use the default rate."
+    }
+  },
+  "budget": {
+    "subtitle": "Annual transport budget of each college and department. Alerts are sent at 80% and 100%.",
+    "add": "Set budget", "edit": "Edit budget",
+    "col": { "year": "Year", "amount": "Budget", "spent": "Spent", "remaining": "Remaining", "used": "Used", "level": "Level" },
+    "level": { "ok": "On track", "warning": "Over 80%", "exceeded": "Exceeded" },
+    "f": { "amount": "Annual budget (ETB)", "hint": "Setting a year that already exists replaces its budget." }
+  },
+  "expx": {
+    "subtitle": "Every recorded expense. Fuel, repairs, per diem and purchases are added automatically.",
+    "search": "Search description or plate...", "add": "Add expense",
+    "byCategory": "By category", "byMonth": "By month", "byDepartment": "By department",
+    "stat": { "total": "Last 12 months", "month": "This month", "average": "Monthly average" },
+    "col": { "date": "Date", "category": "Category", "description": "Description", "vehicle": "Vehicle", "amount": "Amount" },
+    "f": { "amount": "Amount (ETB)" }
+  }
+}

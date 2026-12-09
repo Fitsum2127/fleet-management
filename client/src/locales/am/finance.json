@@ -1,0 +1,81 @@
+{
+  "menu": { "entryExit": "የተሽከርካሪ መግቢያ እና መውጫ" },
+  "fin": {
+    "dash": {
+      "banner": "{{count}} ነገር(ች) የእርስዎን ማጽደቅ እየጠበቁ ነው", "allClear": "የእርስዎን ማጽደቅ የሚጠብቅ ነገር የለም።",
+      "pending": { "vouchers": "የነዳጅ ቫውቸሮች", "workOrders": "የውጭ ጥገና ወጪዎች", "purchases": "የመለዋወጫ ግዢዎች", "perDiems": "የአሽከርካሪ ውሎ አበል" },
+      "items": "{{count}} በመጠበቅ ላይ", "monthTitle": "በዚህ ወር ወጪ", "monthTotal": "ጠቅላላ፦ {{amount}}",
+      "trendTitle": "ወጪ፣ ያለፉት 12 ወራት", "riskTitle": "አደጋ ላይ ያሉ በጀቶች", "noRisk": "በጀቱን የተቃረበ ዲፓርትመንት የለም።",
+      "used": "ከ{{amount}} {{percent}}%"
+    }
+  },
+  "fuelx": {
+    "subtitle": "እያንዳንዱ የነዳጅ አሞላል ከወጪው፣ ቫውቸሩ እና ደረሰኙ ጋር", "search": "ታርጋ፣ ማደያ ወይም አሽከርካሪ ፈልግ...",
+    "chartTitle": "የነዳጅ ወጪ፣ ያለፉት 12 ወራት", "edit": "የነዳጅ መዝገብ አስተካክል", "flagged": "ምልክት ተደርጓል", "flaggedOnly": "ምልክት የተደረገባቸው ብቻ", "receipt": "ደረሰኝ",
+    "stat": { "month": "በዚህ ወር የነዳጅ ወጪ", "liters": "በዚህ ወር ሊትር", "year": "የነዳጅ ወጪ፣ 12 ወራት", "flags": "ክፍት ጥርጣሬዎች" },
+    "col": { "date": "ቀን", "vehicle": "ተሽከርካሪ", "station": "ማደያ", "liters": "ሊትር", "price": "ዋጋ/ሊትር", "total": "ጠቅላላ", "odometer": "ኦዶሜትር", "efficiency": "ኪ.ሜ/ሊትር", "voucher": "ቫውቸር", "flag": "ግምገማ", "receipt": "ደረሰኝ" },
+    "f": { "price": "የአንድ ሊትር ዋጋ (ብር)", "station": "የነዳጅ ማደያ", "receipt": "የደረሰኝ ፎቶ" }
+  },
+  "flag": {
+    "subtitle": "በራስ-ሰር የተገኙ አጠራጣሪ የነዳጅ አሞላሎች። እያንዳንዱን ይገምግሙ እና እንደተገመገመ ምልክት ያድርጉ።", "empty": "ለመገምገም ምንም ጥርጣሬ የለም።",
+    "review": "እንደተገመገመ ምልክት አድርግ", "reviewMsg": "ይህ አሞላል እንደተገመገመ ምልክት ይደረግ?", "reviewed": "እንደተገመገመ ምልክት ተደርጓል",
+    "stat": { "open": "ክፍት ጥርጣሬዎች", "month": "በዚህ ወር የነዳጅ ወጪ" },
+    "col": { "date": "ቀን", "vehicle": "ተሽከርካሪ", "reason": "ምክንያት", "liters": "ሊትር", "distance": "ከመጨረሻው አሞላል ኪ.ሜ", "efficiency": "ኪ.ሜ/ሊትር", "reviewedBy": "የገመገመው" }
+  },
+  "flagReason": {
+    "liters_exceed_tank": "ሊትሩ ከታንከር መጠን በላይ ነው", "low_distance": "ከመጨረሻው አሞላል ጀምሮ ርቀቱ በጣም ትንሽ ነው",
+    "low_efficiency": "ቅልጥፍናው ከአማካይ በጣም ያነሰ ነው", "rapid_refill": "በጣም ቶሎ ተሞልቷል"
+  },
+  "voucher": {
+    "subtitle": "ዲጂታል የነዳጅ ቫውቸሮች። የትራንስፖርት ሃላፊ ይሰጣል፣ ፋይናንስ ያጸድቃል፤ ነዳጅ ሲመዘገብ ጥቅም ላይ ይውላሉ።",
+    "search": "ኮድ ወይም ታርጋ ፈልግ...", "add": "ቫውቸር ስጥ",
+    "stat": { "pending": "ማጽደቅ የሚጠብቁ", "pendingAmount": "በመጠባበቅ ላይ ያለ መጠን", "approved": "የጸደቁ፣ ያልዋሉ", "redeemed": "ጥቅም ላይ የዋለ ነዳጅ" },
+    "col": { "code": "ኮድ", "vehicle": "ተሽከርካሪ", "liters": "ሊትር", "cost": "ግምታዊ ወጪ", "expiry": "የሚያበቃው", "issuedBy": "የሰጠው" },
+    "f": { "liters": "ሊትር", "department": "የሚከፈልበት ዲፓርትመንት", "departmentHint": "አማራጭ። በነባሪነት የተሽከርካሪው ዲፓርትመንት ይጠቀማል።", "expiry": "የማብቂያ ቀን", "expiryHint": "አማራጭ። ነባሪው፦ 14 ቀናት።" },
+    "approve": "አጽድቅ", "approveTitle": "ቫውቸር አጽድቅ", "approveMsg": "ቫውቸር {{code}} ({{amount}}) ይጽደቅ?", "approved": "ቫውቸር ጸድቋል",
+    "reject": "ውድቅ አድርግ", "rejectTitle": "ቫውቸር ውድቅ አድርግ", "rejectMsg": "ቫውቸር {{code}} ውድቅ ይደረግ?", "rejected": "ቫውቸር ውድቅ ሆኗል"
+  },
+  "quota": {
+    "subtitle": "የእያንዳንዱ ዲፓርትመንት ወርሃዊ የነዳጅ ኮታ። ኮታው ሲያልቅ ቫውቸሮች ይታገዳሉ።",
+    "add": "ኮታ አስቀምጥ", "edit": "ኮታ አስተካክል",
+    "col": { "month": "ወር", "quota": "ኮታ", "used": "የተጠቀመ", "remaining": "የቀረ", "usage": "አጠቃቀም" },
+    "f": { "month": "ወር", "liters": "ኮታ (ሊትር)", "hint": "አስቀድሞ ያለ ወር ማስቀመጥ ኮታውን ይተካል።" }
+  },
+  "repairx": {
+    "subtitle": "የጥገና ወጪዎች። የውጭ ጋራዥ ወጪዎችን እዚህ ያጽድቁ።",
+    "stat": { "pending": "ማጽደቅ የሚጠብቁ", "open": "ክፍት የሥራ ትዕዛዞች", "month": "በዚህ ወር የጥገና ወጪ", "warranty": "የሚያበቁ ዋስትናዎች" },
+    "col": { "vendor": "ጋራዥ" }
+  },
+  "pdiem": {
+    "subtitle": "ለአዳር ወይም ለመስክ ሥራ ጉዞዎች የአሽከርካሪ ውሎ አበል",
+    "subtitleDriver": "የእርስዎ የውሎ አበል ክፍያዎች", "search": "አሽከርካሪ ወይም መድረሻ ፈልግ...",
+    "add": "ውሎ አበል ጨምር", "edit": "ውሎ አበል አስተካክል",
+    "tab": { "list": "ውሎ አበል", "rates": "ተመኖች በመድረሻ" },
+    "stat": { "pending": "ማጽደቅ የሚጠብቁ", "pendingAmount": "በመጠባበቅ ላይ ያለ መጠን", "toPay": "የጸደቁ፣ የሚከፈሉ", "paid": "የተከፈሉ" },
+    "col": { "driver": "አሽከርካሪ", "destination": "መድረሻ", "days": "ቀናት", "rate": "የቀን ተመን", "amount": "መጠን", "approvedBy": "ያጸደቀው" },
+    "f": { "destination": "መድረሻ", "days": "ቀናት", "rate": "የቀን ተመን (ብር)", "rateHint": "አማራጭ። የመድረሻውን ተመን ለመጠቀም ባዶ ይተዉት።" },
+    "approve": "አጽድቅ", "approveTitle": "ውሎ አበል አጽድቅ", "approveMsg": "ለ{{driver}} {{amount}} ይጽደቅ?", "approved": "ውሎ አበል ጸድቋል",
+    "reject": "ውድቅ አድርግ", "rejectTitle": "ውሎ አበል ውድቅ አድርግ", "rejected": "ውሎ አበል ውድቅ ሆኗል",
+    "pay": "እንደተከፈለ ምልክት አድርግ", "payTitle": "እንደተከፈለ ምልክት አድርግ", "payMsg": "የ{{driver}} {{amount}} እንደተከፈለ ምልክት ይደረግ?", "paid": "ውሎ አበል ተከፍሏል",
+    "rates": {
+      "title": "የውሎ አበል ተመኖች", "add": "ተመን ጨምር", "edit": "ተመን አስተካክል", "perDay": "የቀን ተመን (ብር)",
+      "hint": "ተመን ለሌላቸው መድረሻዎች በቀን {{rate}} ነባሪ ተመን ይጠቀማል።", "empty": "እስካሁን የመድረሻ ተመን የለም።",
+      "deleteMsg": "ይህ መድረሻ ነባሪውን ተመን ይጠቀማል።"
+    }
+  },
+  "budget": {
+    "subtitle": "የእያንዳንዱ ኮሌጅ እና ዲፓርትመንት ዓመታዊ የትራንስፖርት በጀት። ማንቂያዎች በ80% እና በ100% ይላካሉ።",
+    "add": "በጀት አስቀምጥ", "edit": "በጀት አስተካክል",
+    "col": { "year": "ዓመት", "amount": "በጀት", "spent": "የወጣ", "remaining": "የቀረ", "used": "የተጠቀመ", "level": "ደረጃ" },
+    "level": { "ok": "በሂደት ላይ", "warning": "ከ80% በላይ", "exceeded": "ተበልጧል" },
+    "f": { "amount": "ዓመታዊ በጀት (ብር)", "hint": "አስቀድሞ ያለ ዓመት ማስቀመጥ በጀቱን ይተካል።" }
+  },
+  "expx": {
+    "subtitle": "ሁሉም የተመዘገቡ ወጪዎች። የነዳጅ፣ የጥገና፣ የውሎ አበል እና የግዢ ወጪዎች በራስ-ሰር ይጨመራሉ።",
+    "search": "መግለጫ ወይም ታርጋ ፈልግ...", "add": "ወጪ ጨምር",
+    "byCategory": "በምድብ", "byMonth": "በወር", "byDepartment": "በዲፓርትመንት",
+    "stat": { "total": "ያለፉት 12 ወራት", "month": "በዚህ ወር", "average": "ወርሃዊ አማካይ" },
+    "col": { "date": "ቀን", "category": "ምድብ", "description": "መግለጫ", "vehicle": "ተሽከርካሪ", "amount": "መጠን" },
+    "f": { "amount": "መጠን (ብር)" }
+  }
+}

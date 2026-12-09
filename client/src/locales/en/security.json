@@ -1,0 +1,36 @@
+{
+  "gp": { "copyToken": "Copy pass token", "tokenCopied": "Pass token copied" },
+  "sec": {
+    "scanButton": "Scan gate pass",
+    "stat": { "exits": "Exits today", "entries": "Returns today", "rejected": "Refused today", "out": "Vehicles outside" },
+    "outTitle": "Vehicles outside the campus", "noneOut": "All vehicles are on campus.", "noLogs": "No gate activity today."
+  },
+  "scan": {
+    "subtitle": "Scan the driver's QR gate pass to record the vehicle leaving or returning.",
+    "startCamera": "Start camera", "stopCamera": "Stop camera", "starting": "Starting camera...",
+    "cameraHint": "Point the camera at the QR code on the driver's phone or printout.",
+    "cameraError": "Could not open the camera. Allow camera access, or scan from an image or paste the pass code below.",
+    "fromImage": "Scan from an image", "noQrInImage": "No QR code was found in this image.",
+    "manualTitle": "Paste pass code", "manualHint": "Paste the pass token (Fleet Manager: Copy pass token on the trip page)", "manualButton": "Use this code",
+    "confirmTitle": "Confirm the vehicle",
+    "expected": { "exit": "Vehicle is leaving the campus", "entry": "Vehicle is returning to the campus" },
+    "notUsable": "This pass cannot be used (status: {{status}}). Confirming will record a refused attempt.",
+    "missing": "Pass details were not found. Confirming will record a refused attempt.",
+    "odometer": "Odometer reading (km)", "odoHint": "Enter the reading shown on the vehicle dashboard.",
+    "odoSystem": "System odometer: {{km}} km. Enter the reading shown on the dashboard.", "odoMin": "At least {{km}} km (the reading when it left).",
+    "confirm": "Confirm and record", "cancel": "Cancel",
+    "result": { "exit": "EXIT RECORDED", "entry": "RETURN RECORDED", "invalid": "PASS REFUSED" },
+    "next": "Scan next vehicle",
+    "d": { "vehicle": "Vehicle", "driver": "Driver", "trip": "Trip", "passengers": "Passengers", "exit": "Left at", "entry": "Returned at" },
+    "todayTitle": "Today's gate activity"
+  },
+  "gatepass": {
+    "subtitle": "Every gate pass with the time and odometer when the vehicle left and came back.",
+    "search": "Search code, plate, trip or driver...",
+    "col": { "code": "Pass", "vehicle": "Vehicle", "driver": "Driver", "trip": "Trip", "exit": "Left", "entry": "Returned" }
+  },
+  "gatehist": {
+    "subtitle": "Every scan at the gate, including refused passes.", "search": "Search plate or pass code...",
+    "col": { "date": "Date and time", "vehicle": "Vehicle", "pass": "Pass", "event": "Event", "result": "Result", "reason": "Reason", "odometer": "Odometer", "by": "Scanned by" }
+  }
+}
